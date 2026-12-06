@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://127.0.0.1:8000/forget-password
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"reza@example.com\"\r
+
+    }"
+examples: .resources/forget.resources/examples
+order: 5000

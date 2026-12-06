@@ -1,0 +1,50 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/courses/1/sections
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sat, 05 Dec 2026 05:59:25 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlRFdTN0eUk3Q1g4ZGpTUTF0bytxUEE9PSIsInZhbHVlIjoiODl2dXJjRjBCZmtUMW9jWnU4VVZHQW5JdVdOc2N3U3VZZ0tSaThuUXByYzFFZFhwMHRaQWhxU01QK2Vud29aVkRlYTR0K1p2cVpqL3lYZW9ObzBXY1R0a1ZTWFovUGNDRXBDNjlrdXF0TkxrMElDR1diN3pEeWYrRk5Qa2dQUnMiLCJtYWMiOiI0NTk0NmFlYWY3MGFlNzRhNGIzOTAxNGExNGM5M2YzNDg2YWQ5YmYyNThhYjQzNjQ2MzFhNzBiYjkxMWI5YTNlIiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 07:59:25 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IkNjQ2t4NXlQNjMvcVVualloUzlBd2c9PSIsInZhbHVlIjoicUFSWitNQUFac3BVdm95T04weitiMEFaTzFiZ0JydW9kRmVVMGtCeVNnOFZiSmhUZy9hS3FVai9MNVVDeEJIL3IzamJmVGtaYS9RMnpTb25uNXN3MzAzRVkyRlFNQnZFbTYxUlFYTlczc3ZScFdRdy9OaE1NK3JlYzJKRDN2b1QiLCJtYWMiOiI5MDdiMDI4ZjUwMDM0NmRjZjBiMTE0MTZmMDc0MGM0MjVhMDQ4YzA4NzhmNjViYzI0ZGUxMDY4ODczNjk0YTBiIiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 07:59:25 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      [
+        {
+          "id": 1,
+          "course_id": 1,
+          "title": "Introduction",
+          "description": "Introduction to Laravel",
+          "order": 1,
+          "created_at": "2026-11-30T09:01:21.000000Z",
+          "updated_at": "2026-11-30T09:01:21.000000Z"
+        },
+        {
+          "id": 3,
+          "course_id": 1,
+          "title": "Introduction",
+          "description": "Introduction to Laravel",
+          "order": 2,
+          "created_at": "2026-11-30T09:05:45.000000Z",
+          "updated_at": "2026-11-30T09:05:45.000000Z"
+        }
+      ]
+order: 1000

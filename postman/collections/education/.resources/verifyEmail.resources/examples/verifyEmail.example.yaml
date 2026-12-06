@@ -1,0 +1,43 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/verify-email
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: application/json
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"negin@example.com\",\r
+
+      \    \"code\": \"669781\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sat, 28 Nov 2026 07:19:38 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6ImdnUWVSRTd1K3NMNENjLzBldU1SM2c9PSIsInZhbHVlIjoiZER6UXpEZERnSXJ0L3NMVVBmaXZ3MUJSMjBDVkVaQVBiclNzU3VSQzFrRk1EZTdHbVMwMHc1QkhwWDFsdTN0WGlQNkY3SytoWHZKaVNHam5KNk1tUFdSbXJreDhFdEswdXhKdHVCcVVTUVdGdkxlWnFxcHVHT3IzR05OaGVpRkwiLCJtYWMiOiJhMmY0NjUyZDE4NzA0ZmZlMDY3ZGRmZjFmNTQ1MWU3ZGRiNGQyOTM5OWE4YmZmMDVjODE3MTMzZjg2ZDVjMDc0IiwidGFnIjoiIn0%3D; expires=Sat, 28 Nov 2026 09:19:38 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IjZvalIzdWdFdFpabzdmeThlZWpCNnc9PSIsInZhbHVlIjoiVWxRZmY5SGpVckxXQTJpOFEvNDZXMkExQWMrWXdrekRpRlc5SFlWbXg2REo2OTRsR0dlTk5NMXBBaXdYN1IrVzZvWVdCRjBuYXQzaVJhaXVmTWxlQ1ZEaXNoWnlFaDBCb1JVMEtYcGF2UUVETExmN3lMMHBZeXJZZFN5d3ZIOHkiLCJtYWMiOiI2OWRmMGE5ZWRhYTMwODE4NDM4YTM0MTljYzc2YTkzM2Q1OTNiYzUyMjM3M2NkZTQ4MzAxOWIxNWJlMGI0YjY2IiwidGFnIjoiIn0%3D; expires=Sat, 28 Nov 2026 09:19:38 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Email verified successfully"
+      }
+order: 1000

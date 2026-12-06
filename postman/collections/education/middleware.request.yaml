@@ -1,0 +1,32 @@
+$kind: http-request
+url: http://127.0.0.1:8000/courses
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: ""
+body:
+  type: formdata
+  content:
+    - type: text
+      key: title
+      value: Laravel Course
+      description: ""
+      disabled: false
+    - type: text
+      key: description
+      value: Laravel Course
+      description: ""
+      disabled: false
+    - type: text
+      key: price
+      value: "100"
+      description: ""
+      disabled: false
+    - type: file
+      key: cover_image
+      src:
+        - postman-cloud:///1f1ebda7-9c0c-4370-9604-e5059d2f1d31
+      description: ""
+      disabled: false
+examples: .resources/middleware.resources/examples
+order: 8000

@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://127.0.0.1:8000/verify-email
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"reza@example.com\",\r
+
+    \    \"code\": \"103925\"\r
+
+    }"
+examples: .resources/verifyEmail.resources/examples
+order: 4000

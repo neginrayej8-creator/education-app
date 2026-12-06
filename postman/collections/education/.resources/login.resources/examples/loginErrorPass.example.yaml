@@ -1,0 +1,43 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/login
+  method: POST
+  headers:
+    Accept: "\tapplication/json"
+    Content-Type: "\tapplication/json"
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"ali@example.com\",\r
+
+      \    \"password\": \"12345678123\"\r
+
+      }"
+response:
+  statusCode: 401
+  statusText: Unauthorized
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 23 Nov 2026 09:31:26 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IkRjM1lXemtpb1lkMnlPa0NxRE13cEE9PSIsInZhbHVlIjoiNkVUb0Rva0pRT3hYc0pqZ2NTK1ladUZmcC9rWGh2WCs0aGZPTEw1Unc3QUI1Tjc2OWxVb3liYVZEMHdtSGhLVm1OckFOREY5NDRPQmNzdHVubnZrQnZ4V0EyWlRMWngvNG9NbDZndXVtellUazVXWlJOWDZOWG1aSk8zQ2JTMDciLCJtYWMiOiI4ZjRlODdkMTU3YjZhMTljZjQ4YmNjMjFhYjM4NzZmYTFmMGQzZmQwOWYwY2I0Yzk0MmExNTg1NWQ1NjJjZmI4IiwidGFnIjoiIn0%3D; expires=Mon, 23 Nov 2026 11:31:26 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IjAraFk0Wlp0djBZTW9zdjVXRmovc0E9PSIsInZhbHVlIjoiWTRNUy93UDg2NDdTUTZuRlBWRWpxNDhkYVRycjdMdjgwK0JFNmJvQURuU3pObDhYV0tXU3hUVk1RaFVoUzlwNGp0cXBpUTQrNWZPMzJOaWxkZUxFSXpsREFLbjVnYzhNRVhCRko2ZE5tZWY1VlVuaks2RjMzNjA4SlZUVWMvR0YiLCJtYWMiOiJkYWE0MzM1OGEyMzM2ZGFmMGQ1ODdiOTQyY2I1N2ZjYThkZmMyMDIwODEyNDRhYjJlM2RjOTBiM2NkZjc0YTQ3IiwidGFnIjoiIn0%3D; expires=Mon, 23 Nov 2026 11:31:26 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "The password entered is wrong"
+      }
+order: 3000

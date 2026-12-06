@@ -1,0 +1,63 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/courses
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: ""
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: PHP Course
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: PHP Course
+        description: ""
+        disabled: false
+      - type: text
+        key: price
+        value: "150"
+        description: ""
+        disabled: false
+      - type: file
+        key: cover_image
+        src:
+          - postman-cloud:///1f1ec0f1-8297-4230-9ad1-c014d32bd9fa
+        description: ""
+        disabled: false
+      - type: text
+        key: teacher_id
+        value: "1"
+        description: ""
+        disabled: false
+response:
+  statusCode: 404
+  statusText: Not Found
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sun, 29 Nov 2026 16:13:43 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6ImtUNGMrdnY5UWxpOUxneSt2L2k0RWc9PSIsInZhbHVlIjoiTHlZcTBUSlkrcHRBb1BQNHVyTlVJUDFyVUlTbzNlWHNzT1YvaC9mQk5LVEJQYW5qTWdselVQZVcxMEJyalFnc1FHbkVDNWkyM3ZkcG4wL3JNSHNYUGd6dXNKTml0RWx0MEpyRmlKakd3OXRsb244aFVuT1VmT1MwcXpTcjF2RVEiLCJtYWMiOiJlYjM0N2UyODQ4NTVlNGU4ODM4YjNhM2NmNzdlNTY1Mzg5ZTc0YjQ1MTFjMTA3OGRjNzU1MWY2NDVmYzY2NmRjIiwidGFnIjoiIn0%3D; expires=Sun, 29 Nov 2026 18:13:43 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IjZmQ3Y4TlhianN1YjU5ajlCbXFvQ3c9PSIsInZhbHVlIjoiQ2NyYTRUYVp2ZjIvakR5K1J2SkJic0IzMHBMUFV0TmlvRXNBODNEVnpwSjNUdC9XZDhhNDVUbzFkV2JYS2o4WXlselo4cU9FL3RVK1dZRTVqQlp6WmxFMVpZaTlsenBOZEV0bUtWTjJtS1ZGU1RkaU94anVPdFRMSXZOVXltamgiLCJtYWMiOiI3Mzc3OTFlZWQ2NzU5NDU1NDcxMzcxOGJmMDU1MGRjNWJkNGZiYzNkNDYyMTVjNGMzYWExNTFiN2M4YjE0MTM5IiwidGFnIjoiIn0%3D; expires=Sun, 29 Nov 2026 18:13:43 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Teacher not found"
+      }
+order: 4000

@@ -1,0 +1,53 @@
+$kind: http-example
+name: newLogin
+request:
+  url: http://127.0.0.1:8000/login
+  method: POST
+  headers:
+    Accept: "\tapplication/json"
+    Content-Type: "\tapplication/json"
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"negin@example.com\",\r
+
+      \    \"password\": \"87654321\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sat, 28 Nov 2026 07:20:46 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IkJYb2tRb2J4WlJOM3lYTVNCY3h5QkE9PSIsInZhbHVlIjoiUUtZaWhpWVAwQldpck5RNGVhKzRRQjV5K2VyenhGdmhkWkVsbDhGU2duaWh1TWs0TGoyMWwwQmpOWlhnZGZvVE95S3F2OUxwZFc4NWovMGpoVmd2RW5LUHdlS2NIWmZMcFYyZ014MTNnSWZsZFRoR1RZellxT09NdnN0L2IvYlgiLCJtYWMiOiI1MjdhYzRhNTZjYmI3YzY4Yjg0NGUxMmE4MmY2OTAxNTViYWI1YjI2NWRlMWYwNGU1NjZhY2Q3YTg3MTZlYjVmIiwidGFnIjoiIn0%3D; expires=Sat, 28 Nov 2026 09:20:46 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IjZ2OHBFOGhaaDNiNDlKdHVBaHNJTFE9PSIsInZhbHVlIjoiWUtPcDRDZVAvZjJCOTFFTm1mRlFZdzVJd0YwOXlieVFIenMrOVVSaS9oY1VyYkRFNm9BOHNONW1QeGZ3WGZodjdKV1FCWFBvMGd4WGdpNU16K0RlSkRqNmx2YmdvOWVNNHM4YVNHWGlJSkhPaXBBU3BoRnRndllBWW9MbFZkTDciLCJtYWMiOiIxMjJmYzkyNmFiODI0N2UzNDc5YjA5M2RmNjgzNTVmODk0ZGI0MGVlYzM3YWVmMjQ3M2RlY2IzY2Q5MjA5M2I5IiwidGFnIjoiIn0%3D; expires=Sat, 28 Nov 2026 09:20:46 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Login successful",
+        "user": {
+          "id": 2,
+          "name": "Negin",
+          "email": "negin@example.com",
+          "email_verified_at": "2026-11-28T07:19:38.000000Z",
+          "role": "student",
+          "created_at": "2026-11-28T07:13:18.000000Z",
+          "updated_at": "2026-11-28T07:19:38.000000Z"
+        }
+      }
+order: 4000

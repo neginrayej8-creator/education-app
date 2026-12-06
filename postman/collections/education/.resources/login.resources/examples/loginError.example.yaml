@@ -1,0 +1,48 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/login
+  method: POST
+  headers:
+    Accept: "\tapplication/json"
+    Content-Type: "\tapplication/json"
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"reza@example.com\",\r
+
+      \    \"password\": \"12345678\"\r
+
+      }"
+response:
+  statusCode: 422
+  statusText: Unprocessable Content
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 23 Nov 2026 09:30:01 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlpSdFdLdW5BNnVOV3hBMEpMUzR4c3c9PSIsInZhbHVlIjoiU3pjcHZnSFVOcE5QVjJhSzcxbk9LTXdXTmlRdkZqbkFtWEYwRFJORlhUU2I1VVlRdFY4QXlIWWowTkhyaUxCMWt2M21vRkhlOHBuaGUwa2RmQW5ESWtGTUNlKzRQMHJNbGNBZW8vSEU0YUIwK1ZRNkE4S1AyOW9saURxMVlTR2wiLCJtYWMiOiI5ZTM5NjE4N2M2ZGY4NzE4YTg3MTMyYzYxNjBkM2QwNTQ2MzUxMjdlZWY2YjVkYjgxMjJhY2Y5YTUzZGZmMTUyIiwidGFnIjoiIn0%3D; expires=Mon, 23 Nov 2026 11:30:01 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IkpxVllUT2thdkFDeTRzcnIzMVVMbHc9PSIsInZhbHVlIjoieWJ4YWZKbnVjMFR5OE5PV0xBVHVXWU9zOG5lMDdJSlpZMkhqTWVYcUJaNWRJUDd2T3JZMjY4TXhWTThBZzE4Q0l0SllKZnc0NUpWZkIxQ296dW1QR3RlMThPOTMxQVhlbDFHWkpOb1FKN2JsTVUzZ0Q5VENURlFsMk81K3lQRXUiLCJtYWMiOiI2Zjg4ZTAxY2FiNjFiYTFlYjQ5NzIxZjRjYzdlZTA1MDhmMjM4NTc4YzNkZGY1ZjAxMTA1Njc4NzgwMzRkODliIiwidGFnIjoiIn0%3D; expires=Mon, 23 Nov 2026 11:30:01 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "The selected email is invalid.",
+        "errors": {
+          "email": [
+            "The selected email is invalid."
+          ]
+        }
+      }
+order: 2000

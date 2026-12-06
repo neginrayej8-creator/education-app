@@ -1,0 +1,70 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/sections/1/lessons
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: ""
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: جلسه دوم لاراول
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: ابزار کار با لاراول
+        description: ""
+        disabled: false
+      - type: text
+        key: order
+        value: "2"
+        description: ""
+        disabled: false
+      - type: file
+        key: video
+        src: []
+        description: ""
+        disabled: false
+      - type: file
+        key: file
+        src: []
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 30 Nov 2026 10:30:55 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlBhajI2NGlHVVgxa0dRMEpZbThweXc9PSIsInZhbHVlIjoiakloWUlFai9DZytOcS9Falp1Vy9nazgrU1ljVmg4V25LaEZnTzlhOFZPdVZrVFFtODd1S0syVGZEMlZpVU85SFplakY1cE1pa0diV3d6cVFCWXlYZDhrT2VGOC81YmRxY1AxZVRobS8rVXR1dWhXdTdmNEQyYTljT08vUmcrckoiLCJtYWMiOiIzNGM3ZjY0YzlhNzBkMzI3NzAyY2Q2YjgwM2YzZWM4MDEyNjBhYThkMGYyZGM2ZWIwZmNjODI2ZWQ1MGUyMTY3IiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 12:30:55 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IlJrQ2xZZkY3TVdjZjJSMEErZVcwSHc9PSIsInZhbHVlIjoiY2VSMHJBNnp3a2JWdjlyS2g5YSs0UVlYZjA1SFl1L3p1dWdtRW9qT0hKQmtTNXVzRXhnWExtcFd2ajZ5dE5FazFtN2RpT0hCdlNXWDVmeUhsQkxqS1Y2VHFPS0drTlhla1NCR0lrclVzQTA0bEZ5RXBlSGZROHJyRk5ialpkY20iLCJtYWMiOiJhZTc1ODAyMjJiNTQ3OTMxODVjODBlNTllNGViYmE2OTcyM2EzM2ViZmVlMTEyNDRhNjJmNzg5YWQ2NDQxNDRkIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 12:30:55 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "title": "جلسه دوم لاراول",
+        "description": "ابزار کار با لاراول",
+        "video": null,
+        "file": null,
+        "order": "2",
+        "section_id": 1,
+        "updated_at": "2026-11-30T10:30:55.000000Z",
+        "created_at": "2026-11-30T10:30:55.000000Z",
+        "id": 2
+      }
+order: 3000

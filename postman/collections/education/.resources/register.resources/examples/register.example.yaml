@@ -1,0 +1,51 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/register
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"name\": \"Ali\",\r
+
+      \    \"email\": \"ali@example.com\",\r
+
+      \    \"password\": \"12345678\",\r
+
+      \    \"password_confirmation\": \"12345678\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 23 Nov 2026 06:52:02 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6ImFQWEVRcjlpdGdYdHdidHF4Z2NmZ1E9PSIsInZhbHVlIjoiQmdZYldZR3IxU1MxZ1k0Y0dUUWVuc2xCT01zSlh3STZUbStZU0xyRzFVVkNrK2M5dEFPcnhUeWZNL3hpVzlETjE4enowSXZFRWpaSmx6cU1MdmpvT29xV00rcVpZeW5sNUh3b1Y0dnAydk1vOSs0eHRkM3YyWm02cUU3b3pqQXAiLCJtYWMiOiJlNjRkZjdkYTg1MmVmOTJjNmM3ZTc0YzIxZGY3YTI4NWQyOTBmM2E5ZjBkMmM4ZmVjMTg5NTkwYzRmZTYyZTNjIiwidGFnIjoiIn0%3D; expires=Mon, 23 Nov 2026 08:52:02 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6ImIvU2RSUXZCM3k5TGYzN2RYQllBbUE9PSIsInZhbHVlIjoiKzZIK3h2VHZETTBVd1M2VEJUdnBxYUd2TTFJWjJoMEhzTCs4ckZwYUMrc2ltVGVwTy9QSEpQVHdxRUN0RHd0YStMTnZHL3lTN3hBNi9HMTdPcDA0V05uZ0p0NWdPSUtXSVk5cFJBQmJJbTdHRWlvb1UzejBhbnU0VTVJSjh0MmciLCJtYWMiOiI4ZjBkZDg5YzliNzAxNGYxNmY2Yjg5YjFiNGQ3YjhkZGE5MzM2MmUzMTVhNDFlYTZiZGRiOWI1ZjM3ODgwMWViIiwidGFnIjoiIn0%3D; expires=Mon, 23 Nov 2026 08:52:02 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Registeration success",
+        "user": {
+          "name": "Ali",
+          "email": "ali@example.com",
+          "updated_at": "2026-11-23T06:52:01.000000Z",
+          "created_at": "2026-11-23T06:52:01.000000Z",
+          "id": 1
+        }
+      }
+order: 1000

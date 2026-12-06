@@ -1,0 +1,62 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/sections/1/lessons
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: ""
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: جلسه اول لاراول
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: آشنایی با لاراول
+        description: ""
+        disabled: false
+      - type: text
+        key: order
+        value: "1"
+        description: ""
+        disabled: false
+      - type: file
+        key: video
+        src: []
+        description: ""
+        disabled: false
+      - type: file
+        key: file
+        src: []
+        description: ""
+        disabled: false
+response:
+  statusCode: 403
+  statusText: Forbidden
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 30 Nov 2026 10:26:16 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6Ik54d3hqTCtCWmQ5RUZEZXZtOXpPRWc9PSIsInZhbHVlIjoiZjBrYVRGQ2FVTFN2ZndOUnUxWXZsY2ZWemlReWZJS3I4cW4vVEVGVFNGMTVOdEhSdkx1Q09NbHZTQlhsMEZmeTVKVDNhZ3Bqd2RtTEJ2QTJFb20xNjkrODM2TUM1d1BPbFVMRFhOcmtVTGZWd3o2Y2lLWUlXUWlWcVJDMDhLT1QiLCJtYWMiOiJkYjhmOTE4ZjE5NjQ1MTJmNWQxNDNiM2JjMWI3NjNkNGJmNzU3MzhkN2RkNjY3MDc0ZTA1YzNlZTllNzIwM2MwIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 12:26:16 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6ImRTQ0tFTkJ5WHlHY01iRm8vdHpXVkE9PSIsInZhbHVlIjoiRzA4ejBvcmxlcTlvc1c5UDVJTGpwaVhRTy9NM3hXT2R6azJOS1hud0Npa05HVlhYeWdEZWdUbjU3NE0rS05STStEUENCTFdWRkJ5cU1QM3NKZ0VtbVFaWlM1UEVmY3FnRmFaamN6WU9VVEIwY0xScVgvUENhb3VxZUNGZllydU0iLCJtYWMiOiIzYWQ3ZTVhMGRlOTEyNzViMzRiN2Q0YWZlNDBkNDc3MmU4MWFiODRhMjgyMTRiMTQyMzg3ZGM3NzM1OTNhYjE4IiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 12:26:16 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Access denied"
+      }
+order: 1000

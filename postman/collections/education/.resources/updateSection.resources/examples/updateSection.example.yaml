@@ -1,0 +1,54 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/sections/1
+  method: PUT
+  body:
+    type: json
+    content: "{\r
+
+      \    \"title\": \"Updated Section\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sat, 05 Dec 2026 06:51:03 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IkNQVVVRdkNNaEMrOHVqZVpUTEtNZEE9PSIsInZhbHVlIjoiSnZjNUc0WGptYjJCMEhoY3hneUphMjh5Y2o3UXB2VmNRek1BMVZXZmVRQ1Z3WmI3Q1g1ZHRqZjk0dmd1am50SWRFNks3dFBFM0xEckUwd3pOampGWkhrbnQ3dXc1TVhTcEs4dStoc2ZicGg3cWxHZXB1ZXJVTnAzM2E1Y2dwb0siLCJtYWMiOiJkM2YzNjdkYjgyMWRiN2M2MmFhMzcyMGFkZjEzZjBkMjJmNDQ2OWIyZjFiNDcyMjNkZDkxODI1ODI2ZTQ3OTQ4IiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 08:51:03 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6ImE4bURCb1FVVDV3S3NBNk5GWEtDb2c9PSIsInZhbHVlIjoianUvdi9CNFdPRStUZnJtc245YU42a3N2RmNwd3RhRXg5Qm80WHhuazRieGp1dDhTbmlKVFBxWWliVHBhVFFadE5YS1E2UzUvM0VMRjE4czhYNDdLVlkxOEUrcWg2bm1ZY0hxZ1JmK0NhWGl1YjNoWTNFbWl3LzBSUXJFNWVncWwiLCJtYWMiOiJkNDNhNzVkZTc1Y2JhOTcwNzllYjAxMGU1NWRkYTQ0YjA4MjM4OTIzYjczNmI4ZGJkOGRhZmMyNDhhMDgzN2U5IiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 08:51:03 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "id": 1,
+        "course_id": 1,
+        "title": "Updated Section",
+        "description": "Introduction to Laravel",
+        "order": 1,
+        "created_at": "2026-11-30T09:01:21.000000Z",
+        "updated_at": "2026-12-05T06:51:03.000000Z",
+        "course": {
+          "id": 1,
+          "teacher_id": 2,
+          "title": "Laravel Course",
+          "description": "Laravel Course",
+          "price": "100.00",
+          "cover_image": "images/1795946060_win 11 whight.jpg",
+          "created_at": "2026-11-29T09:54:20.000000Z",
+          "updated_at": "2026-11-29T09:54:20.000000Z"
+        }
+      }
+order: 1000

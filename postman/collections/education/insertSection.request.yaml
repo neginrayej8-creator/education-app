@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://127.0.0.1:8000/courses/1/sections
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Introduction\",\r
+
+    \    \"description\": \"Introduction to Laravel\",\r
+
+    \    \"order\": 1\r
+
+    }"
+examples: .resources/insertSection.resources/examples
+order: 9000

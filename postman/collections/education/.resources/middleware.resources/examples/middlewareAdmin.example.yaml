@@ -1,0 +1,70 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/courses
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: ""
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: PHP Course
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: PHP Course
+        description: ""
+        disabled: false
+      - type: text
+        key: price
+        value: "150"
+        description: ""
+        disabled: false
+      - type: file
+        key: cover_image
+        src:
+          - postman-cloud:///1f1ec0f1-8297-4230-9ad1-c014d32bd9fa
+        description: ""
+        disabled: false
+      - type: text
+        key: teacher_id
+        value: "2"
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sun, 29 Nov 2026 16:12:17 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlpxR01FcU9TZ21vdzJsS0s5WGF3a2c9PSIsInZhbHVlIjoiRFI2ckJiK1NMTVJCU3R2aVhhVENkTS95Y2VEWDVTOGE4UTZRRVZTeHdpMzVveEFrc1ZLZWxzQ2RJeTBGVXo2NkNWV0l2WUs3UmFFT2ZLc0lXanRlT1dPcXp5dWZhdElMRTJMMjkrN1dveWk5Qy9SaCtMUFpONnJDODFLQ0trbW4iLCJtYWMiOiI5YmQyZmZhYzVhZmNlMTdjYWI4N2U1NGQxZjBlY2FhYjVjY2ViOWQxMTYxMWM1YjM5YjNmMjk0ZjFkYWM5NzBhIiwidGFnIjoiIn0%3D; expires=Sun, 29 Nov 2026 18:12:17 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6Ilg0NXV4VHE4aDREcmd5Rjk2Q0RXTlE9PSIsInZhbHVlIjoiRGltZWgxdDRqekJmZkVTUHhIS3ZBeUQ3bEJnUGg4Yy9ORkYzeGEyTHArWmYrS0hld0c3SEUzaWt3NHJNU1ROVlpUQUN6N1AxTndPLzVza1ZxSkNaRUU3RTltYkJ5L3J3cGVXR3RWamNZNG5CM2EwcVNHTTJvNVlteC9TRFdVK1giLCJtYWMiOiJlNDZjYzBkZjQxMjhlOWVhNGZlNmIyYTQxNGE5MTk3NWYxYzhjNWM4MTk0NDk4NGIwOTk5ODJiZWUyZWYzMmU2IiwidGFnIjoiIn0%3D; expires=Sun, 29 Nov 2026 18:12:17 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "title": "PHP Course",
+        "description": "PHP Course",
+        "price": "150",
+        "cover_image": "images/1795968735_دنبال-بهترین-لپ-تاب-های-گیمینگ-2022-گلدن-آفر.jpg",
+        "teacher_id": 2,
+        "updated_at": "2026-11-29T16:12:17.000000Z",
+        "created_at": "2026-11-29T16:12:17.000000Z",
+        "id": 2
+      }
+order: 3000

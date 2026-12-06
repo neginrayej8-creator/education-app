@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://127.0.0.1:8000/sections/3
+method: DELETE
+examples: .resources/deleteSection.resources/examples
+order: 16000

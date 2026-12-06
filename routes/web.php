@@ -1,7 +1,44 @@
 <?php
 
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\CourseController;
+use App\Http\Controllers\ForgetPasswordController;
+use App\Http\Controllers\LessonController;
+use App\Http\Controllers\SectionController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
+})->name('home');
+
+Route::get('/courses', [CourseController::class, 'index'])->name('courses.index');
+Route::middleware(['auth', 'role:teacher,admin'])->group(function () {
+
+    Route::post('/courses', [CourseController::class, 'store'])->name('courses.store');
+    Route::put('/courses/{course}', [CourseController::class, 'update'])->name('courses.update');
+    Route::delete('/courses/{course}', [CourseController::class, 'destroy'])->name('courses.destroy');;
+
+
+    Route::post('/courses/{course}/sections', [SectionController::class, 'store'])->name('section.store');
+    Route::put('/sections/{section}', [SectionController::class, 'update'])->name('section.update');
+    Route::delete('/sections/{section}', [SectionController::class, 'destroy'])->name('section.destroy');
+
+    Route::get('/sections/{section}/lessons', [LessonController::class, 'index'])->name('lesson.index');
+    Route::post('/sections/{section}/lessons', [LessonController::class, 'store'])->name('lesson.store');
+    Route::put('/lessons/{lesson}', [LessonController::class, 'update'])->name('lessons.update');
+    Route::delete('/lessons/{lesson}', [LessonController::class, 'destroy'])->name('lessons.destroy');
 });
+
+Route::post('/register', [AuthController::class, 'register'])->name('register');
+Route::post('/verify-email', [AuthController::class, 'verifyEmail'])->name('verifyEmail');
+Route::post('/login', [AuthController::class, 'login'])->name('login');
+Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
+
+
+
+Route::post('/forget-password', [ForgetPasswordController::class, 'forgetPassword'])->name('forget.password');
+Route::post('/reset-password', [ForgetPasswordController::class, 'resetPassword'])->name('reset.password');
+
+Route::get('/courses/{course}', [CourseController::class, 'show'])->name('course.show');
+
+Route::get('/courses/{course}/sections', [SectionController::class, 'index'])->name('section.index');

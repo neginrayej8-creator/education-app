@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/courses
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"title\": \"Laravel Course\",\r
+
+      \    \"description\": \"Learning Laravel\",\r
+
+      \    \"price\": 100\r
+
+      }"
+response:
+  statusCode: 403
+  statusText: Forbidden
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sun, 29 Nov 2026 09:10:20 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlRzYzhtVkdQa21lUVVETWNvS2xPbXc9PSIsInZhbHVlIjoiMGs1NFBEUStuMWhQU2g5dlFVWmdGb3h2U0dUWjd6SlVXdnJ5WVhVQ3N0SjI5V3VBczJuYnlwRU1tYzZCQ0Y3cGhBOVE0bE5pRkFqNGZKUmxKNnVqSjhYMDZ6NWg5OUxkWFN2bEI4OWJlZkRwbS93eXVlUGtRV3Ivd0FWQ3Z6eEkiLCJtYWMiOiIzYmZiY2QxY2ViYjUxODEwMTEzZmM0Njg3MGI4ZDgxNDU3YjQ3ZDg4MWI1NDZiZjZmZjRkZjJhNjY0MzExN2JmIiwidGFnIjoiIn0%3D; expires=Sun, 29 Nov 2026 11:10:20 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6Imd4eEFwai9YMnRQcXpkbWRzblR5R3c9PSIsInZhbHVlIjoiTzlGN2FlNjhuMmVKSWwrbEQrL0RjNFBNU3RTZGN2Q0JWbkIwOWJBZVFKSVh3ditCeitJWGYyZUZFMVZLM1NNSDlNTXU0aXdNWEVIaU5LbjMzb3NoRHgwYk1vVmZZL1hVWm1hUWpON3BIbHpib1MwOE9WOU1oWWc1eEhVcjhuZEYiLCJtYWMiOiIxM2M5OTVlM2YxZTEzMzgzNDlkNDhkNTc1ZmQ0NDViMTAzMWM4NzRlZGQxZDJkOGZhYWUzMDlhOTJkMzlmNTU2IiwidGFnIjoiIn0%3D; expires=Sun, 29 Nov 2026 11:10:20 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Access denied"
+      }
+order: 1000

@@ -1,0 +1,52 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/login
+  method: POST
+  headers:
+    Accept: "\tapplication/json"
+    Content-Type: "\tapplication/json"
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"ali@example.com\",\r
+
+      \    \"password\": \"12345678\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 23 Nov 2026 09:28:25 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6Ino3MGdrV1ZLVEo4cWh0MUZEZFhXQlE9PSIsInZhbHVlIjoiZXFZNzhjR2V5VzBJbzFQcElualBLVjR4RGd4eDhER09udkZlQnVSbkx5dlA5NXNYcnJIcUJvdzZrUEdqZ09CTHZvRzBRdXRweG9kMXp6VFl6dkJIZmZvYnBqcHNCbnQxR0xhbTNWTXA1NEJscnF0RUlTMVdURmcydGl4M094bWEiLCJtYWMiOiI1MjkzMzMxYjgyYThjZGRjMjdkYzgxMWFiODc3Y2Y3OTJhYmZmOWU4ZWQ1M2RmZWEyM2E3Yzk2Mzc2NzIxMDliIiwidGFnIjoiIn0%3D; expires=Mon, 23 Nov 2026 11:28:25 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6Imx2V3l4eW1zZkJWWWVUNjU4QlcrZFE9PSIsInZhbHVlIjoiRzYwRHI2eVhrRXF3K01iMUlxMS8ycEhtZWhDcTBYa0FnZG1GQUszVFhzVGlXbWN1YkVlbEFyaE12cHc2OEdvdGc4S2ZrVmpmRFRJR283cDRsNENwTDJBaTJ6UEwrL2g4cmRTbndJNzIvZjlTdUdmUVoyOGFYOE1JRURMMitXUm8iLCJtYWMiOiIwNWU3YmFmZjcxZWNhYTI3MGZjMTU4NzA1MDRhZjVmNDAzYWUyMGY5ZjFlOWZlZWRmMTc4YmU2YWNhNTgwODdhIiwidGFnIjoiIn0%3D; expires=Mon, 23 Nov 2026 11:28:25 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Login successful",
+        "user": {
+          "id": 1,
+          "name": "Ali",
+          "email": "ali@example.com",
+          "email_verified_at": null,
+          "role": "student",
+          "created_at": "2026-11-23T06:52:01.000000Z",
+          "updated_at": "2026-11-23T06:52:01.000000Z"
+        }
+      }
+order: 1000

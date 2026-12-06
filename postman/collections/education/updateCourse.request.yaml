@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://127.0.0.1:8000/courses/1
+method: PUT
+body:
+  type: formdata
+  content:
+    - type: file
+      key: cover_image
+      src:
+        - postman-cloud:///1f1f093b-fe80-4a30-ad03-e5b4bcd6c0ff
+      description: ""
+      disabled: false
+examples: .resources/updateCourse.resources/examples
+order: 18000

@@ -1,0 +1,36 @@
+$kind: http-request
+url: http://127.0.0.1:8000/sections/1/lessons
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: ""
+body:
+  type: formdata
+  content:
+    - type: text
+      key: title
+      value: جلسه دوم لاراول
+      description: ""
+      disabled: false
+    - type: text
+      key: description
+      value: ابزار کار با لاراول
+      description: ""
+      disabled: false
+    - type: text
+      key: order
+      value: "2"
+      description: ""
+      disabled: false
+    - type: file
+      key: video
+      src: []
+      description: ""
+      disabled: false
+    - type: file
+      key: file
+      src: []
+      description: ""
+      disabled: false
+examples: .resources/insertLesson.resources/examples
+order: 10000

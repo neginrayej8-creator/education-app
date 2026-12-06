@@ -1,0 +1,48 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/lessons/1
+  method: PUT
+  headers:
+    Accept: application/json
+  body:
+    type: json
+    content: "{\r
+
+      \    \"title\": \"Updated Laravel Lesson\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Tue, 01 Dec 2026 13:24:38 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IkFkZ0xGV1VjeFNCWlJ4enNGYnRQL0E9PSIsInZhbHVlIjoiM05NRHd6U1BBcUVTRzQ3MU9WR004cmRlMDhKaWNRYUFTcDdESTFiMWRrNVplNjRQSE5TYVlhWndDN1pHOUxVdUhQR3l1djRpRlNxMThXV2l6cWJtWHhZWlN2TGY1Z25VM2ZTT2JjbFFMTU5qRU45TVNVaGZDVmorS1RmOU9xd3kiLCJtYWMiOiI3NTFiZTk3MzgxOTU3OWUxZDJmMjE0ZGUzZjgwZmRiYjRiMTNlYzBkMTRkNzVjOWI0MTY5NzUwNmRkZDlkMzNjIiwidGFnIjoiIn0%3D; expires=Tue, 01 Dec 2026 15:24:38 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6ImNJR3gzc3NwcGRRVXV4UDJ6RzQvK0E9PSIsInZhbHVlIjoiMmxkNHhKWm9Dcm9iWnhYVVJhYzR2TUlaWW9VTjBleFdVM1M2d2U3bHUvODhmRTViN2cyUGZ5enFCamVveUlLT3pJOVRnTmFyK0NvemtTaDZMRnRhNDNta1gwblF3L20rOXF3WEF0VnpWekRZYjI4ZmFJN2xlWlVENEtPMUhLcTEiLCJtYWMiOiJjZmQzM2YwZDFiOGUxYzc3ODA2NDZhMmE0MmE0ZTRlNGU0N2QxOTE4ZDIxNTFlNDIxYWZiMWUwN2FhYjcyM2NjIiwidGFnIjoiIn0%3D; expires=Tue, 01 Dec 2026 15:24:38 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "id": 1,
+        "section_id": 1,
+        "title": "Updated Laravel Lesson",
+        "description": "آشنایی با لاراول",
+        "video": null,
+        "file": null,
+        "order": 1,
+        "created_at": "2026-11-30T10:27:39.000000Z",
+        "updated_at": "2026-12-01T13:24:38.000000Z"
+      }
+order: 1000

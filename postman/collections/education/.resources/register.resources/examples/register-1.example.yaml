@@ -1,0 +1,52 @@
+$kind: http-example
+name: register
+request:
+  url: http://127.0.0.1:8000/register
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"name\": \"Negin\",\r
+
+      \    \"email\": \"negin@example.com\",\r
+
+      \    \"password\": \"87654321\",\r
+
+      \    \"password_confirmation\": \"87654321\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sat, 28 Nov 2026 07:13:26 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IjZOSkIrazduRnNQZ1dyWGxUaDUxK0E9PSIsInZhbHVlIjoiNXdxd05DM3BnU2pJRnJpQ1FyV1l1L0tXRW13UktQMElwRElVazdCa3ZDTnZ2Q2pqQ0dkTXVRT0tvMEd1S1IyM0tiUEQ0dmdKUURKclVvQWpXWUxPaUgrVU5zbFRUamlEUENJTisvSUUyTlhwbEJwYStLTFQrWjNDenlMci9hMXoiLCJtYWMiOiJmNGI4Zjc0ZmJmY2I5YmJmZjE1NzQxYjgzNjJlMjhjZWRkNDZjOTI2ZjM4ZjdjYzQyZTdkNThhZWQzMzg0OGU3IiwidGFnIjoiIn0%3D; expires=Sat, 28 Nov 2026 09:13:26 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6Ikp3dys4WUcydUdNYXM2VlFVV0licFE9PSIsInZhbHVlIjoiMitnTnYwdUpvSk5aSUhWMXdncTJ3QzNnQ2NJSHNkaE5nV0xxV1k1Wlp5SnZZSWx5MkFSSDhsYmxwWnBya0RtbWJxV0E0WXdpZVExTFNaTm1GcVM5eUM5MVZ3NjVJeXRQL1Bqb0pZRGQzenNwbjZGdDlmVVhOUTk1R1lnQ2xyc28iLCJtYWMiOiJjYTRkMmYyOTQzYzNmODYyYjhjZTdhMTVmNWQwMjkxYTIxNjBjZWVlYTcwM2UyNDlkZTA1YTczNWU2YTkyN2JjIiwidGFnIjoiIn0%3D; expires=Sat, 28 Nov 2026 09:13:26 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Registeration success",
+        "user": {
+          "name": "Negin",
+          "email": "negin@example.com",
+          "updated_at": "2026-11-28T07:13:18.000000Z",
+          "created_at": "2026-11-28T07:13:18.000000Z",
+          "id": 2
+        }
+      }
+order: 2000

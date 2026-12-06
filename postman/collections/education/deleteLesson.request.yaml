@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://127.0.0.1:8000/lessons/1
+method: DELETE
+examples: .resources/deleteLesson.resources/examples
+order: 13000

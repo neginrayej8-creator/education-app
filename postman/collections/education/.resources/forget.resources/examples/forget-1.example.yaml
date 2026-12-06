@@ -1,0 +1,42 @@
+$kind: http-example
+name: forget
+request:
+  url: http://127.0.0.1:8000/forget-password
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: application/json
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"reza@example.com\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sat, 28 Nov 2026 15:52:05 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IjJoUkVMUnViNFRwVWxVK1VXUkM0VEE9PSIsInZhbHVlIjoicjNsbU8yRkFEM25YamcySC9EZjJvYlB3UUQwLzM4enZuNm5RZHUvdjNEdVBhVG1Vc0kwc2pxOTBraEZqaXFRN0plNnZYM1hWUlpMU202Z0lKdHQ4NVpyT0ZYaExBenQzQ1lWM290RVo5K2tKUjJnSWpTRXM3dmd1SUk5MnFoT0wiLCJtYWMiOiJhYTlkYTFmZjQ0ZDRlZDI5YTJkMDAwMTYyZjQ3NzE0ZjNmMjA0MmFjZWMzOGJjMmQyNjAwNzQwZTE0Yzg5MmJiIiwidGFnIjoiIn0%3D; expires=Sat, 28 Nov 2026 17:52:05 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IlF6UWdSN1UyRUdQVTdRTFlldTdSZ0E9PSIsInZhbHVlIjoiODljTS9sRUcweTczOE9rZzJ0SUF1c0VUazZxWEEwOG9Ha3JROWE4eW5HT3hCbnJjMmJZUStsNkhIWFVCMVpJWGdCOWZTdWVIV3B2d1dNOExyYlBwanNucGpjeDZpZ3p6ekRNS1B2akxFcExqRkplNkgycXJnbVh2OWRpSnBDeWciLCJtYWMiOiIwZDhlOTZlZTIyMjk1ZmI0YzhlMTcyYjkwMDU4ZDIzN2YyMzVjZDEyZmFjMjU3MDViN2VmMjVlMzVmODFhZmFmIiwidGFnIjoiIn0%3D; expires=Sat, 28 Nov 2026 17:52:05 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Password reset email sent successfully"
+      }
+order: 2000

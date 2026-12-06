@@ -1,0 +1,70 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/sections/1/lessons
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: ""
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: جلسه اول لاراول
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: آشنایی با لاراول
+        description: ""
+        disabled: false
+      - type: text
+        key: order
+        value: "1"
+        description: ""
+        disabled: false
+      - type: file
+        key: video
+        src: []
+        description: ""
+        disabled: false
+      - type: file
+        key: file
+        src: []
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 30 Nov 2026 10:27:39 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IkZXVkR0aXh2azkwM0xKMENldDZtS2c9PSIsInZhbHVlIjoicWk3ZC9YVDVpcDNoQWpuSVU5ckRrdVVqWmM2YUt2d0xpS3F4WWpOS081YXdabGgvT2dncW9YMFJBb3pOUzgra3NGREkwdjRZTjZNaXhqeE1xQ21lNXNGSGpHQXVhNmlib3Q5YWtFM3QzSFdINlBTaSs3Zm11QWNTNlR5bE9XaWgiLCJtYWMiOiIyYjBlODE4YjIxYWVjMjY2MDM2NDM4NDEyNzk2NDg5ZWEwZWMxYWViNzFjMmE1OWE5MDQxNGVkNTJmNDFjMDVjIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 12:27:39 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IkRIZzJZa0VGczZsU3VhdWlLY1R3M3c9PSIsInZhbHVlIjoiOHJSSmt4UVo1LzNRcmlQRzVoRDd3ZWY0TGRFWFExVWd1UkVESkJVUTNDTjUzVVR1K2lzL0NiNndyVUloS2RVWXdZakpTKzFBcnNSREcxNTEyMHpjMVFWTkhXUUlMN2JiS2JnLzQwL1NWNThuTGJ0Y0NpUFZ3M1pKbVNhR2ZLV2UiLCJtYWMiOiI5MTYzNjBiNWI2NDhmNTc1NGYyOTdkNTQ4ZTRjNzFlOTFhOWZlMmI1ZGVhMTJhMDBjZmE2Y2I2NGJiYWVmMTc3IiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 12:27:39 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "title": "جلسه اول لاراول",
+        "description": "آشنایی با لاراول",
+        "video": null,
+        "file": null,
+        "order": "1",
+        "section_id": 1,
+        "updated_at": "2026-11-30T10:27:39.000000Z",
+        "created_at": "2026-11-30T10:27:39.000000Z",
+        "id": 1
+      }
+order: 2000

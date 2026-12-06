@@ -1,0 +1,31 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/sections/3
+  method: DELETE
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sat, 05 Dec 2026 07:36:47 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IjBMRzNycms0QmptVE9oazJuOTUwWkE9PSIsInZhbHVlIjoiVXRNeENRRFFNTC9OV2FQNThaTVhsRCs0aUJ6TDNvTDU5cFhsQWNuSkpKRGRwQ3dMSmw3V1BrajRVRlZoN2Z1emZiQ2JiVDc3VVRPaWhYNU9QUk8yMjhORFA0NFAwUFFsWEVUMWVOUHhxTEdvWmhEUksza0cyUVZsNmd5OWNjd2kiLCJtYWMiOiIzOTZiNTFhZWVkNGQzMzYzYjFlNjU0YWJmMDk0Nzc3ZmE0NjQ1YzdkYWM2ZmZmNjJiMjY5ZTY1ZWM4YzlmMTIxIiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 09:36:47 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6Ik9FZHJNeWNldHcwMytNT1NYaTFJWFE9PSIsInZhbHVlIjoib1VxbzBHdzhuWmJHbENBbFhBamZVS3dKVWp1aU5ERFFhVm1JaDlWeHN5SnRzR25vUHpCWEI4elZpV3lNQXVLYUUzcWE1N1NOaVpuRnZYOE5KYzBMSTNHMWxiZ1NBWVVxakhYNDN5L2pvNWo2Y0Jza1MvL3J0ZnBDWGllbzJUbFUiLCJtYWMiOiJkM2FjNDkwMjNlMGY5NDIyOTM2ZTMzNzFiMWIxMGMyMzJiZWEyNDhiM2I5ZjM5ZjIwYWVhM2MyMjllMDZlZjM4IiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 09:36:47 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Section and its lessons deleted successfully"
+      }
+order: 1000

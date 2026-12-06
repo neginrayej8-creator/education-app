@@ -1,0 +1,51 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/courses/1/sections
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: application/json
+  body:
+    type: json
+    content: "{\r
+
+      \    \"title\": \"Introduction\",\r
+
+      \    \"description\": \"Introduction to Laravel\",\r
+
+      \    \"order\": 1\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 30 Nov 2026 09:01:21 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlEwaDF6SEFvamI0anU4Q2hkMUhPY1E9PSIsInZhbHVlIjoiT21Zdk1pRXc2RnJjRWJSVlZVL2FoTU14ZENCemw2b0djOE1kTm5SS09IaEZSREM0aWFPWUNKSjJnSFVjZ25mOVlHeVZxL3cyMnVjNy85UWRGRFp1bGhrT0pkSWpubUM5bkhndlRiaWpUekJjQ3c3ejlyblh0VnhiMkxTNnVNTm8iLCJtYWMiOiI3Yzc5ZjA2NzE4OTYyOGJjZDM0ZDIxNDQ4MDcxNjU0OWU2NmE4YTM0YjEwMWI2ZTRiYmFlYjg0MmYxM2JjMDQ5IiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 11:01:21 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6Im1FY0lQV2drTkd1U3ZScG03S3Eva2c9PSIsInZhbHVlIjoiSUVWZzNJK0h2aVR4T24wREFwSzhDc1NZUHhUd2FwTEpETWFEdmtpbCtlR1RzNW14UXdmR3B6UEJuTGkxRk9RZ0R2QXorOERWU0RWb2ZqRTVzOEY0TTArRUlqQ3Rrdzltb1E0RUNScm4wcjNla0IxZmV5VVhrMnQybGVhT05OQVEiLCJtYWMiOiJmYWNiZjkzYTYzMzk2ZDFlYTkxYzcyODE4ODhkN2ViMDY2MjgwNzM2NGViMjUyNjlkM2E5NTA3MzAyMDlkY2YwIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 11:01:21 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "title": "Introduction",
+        "description": "Introduction to Laravel",
+        "order": 1,
+        "course_id": 1,
+        "updated_at": "2026-11-30T09:01:21.000000Z",
+        "created_at": "2026-11-30T09:01:21.000000Z",
+        "id": 1
+      }
+order: 1000

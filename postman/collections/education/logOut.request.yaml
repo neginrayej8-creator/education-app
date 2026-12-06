@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://127.0.0.1:8000/logout
+method: POST
+examples: .resources/logOut.resources/examples
+order: 7000
