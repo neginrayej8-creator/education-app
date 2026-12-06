@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CourseController;
+use App\Http\Controllers\EnrollmentController;
 use App\Http\Controllers\ForgetPasswordController;
 use App\Http\Controllers\LessonController;
 use App\Http\Controllers\SectionController;
@@ -27,6 +28,16 @@ Route::middleware(['auth', 'role:teacher,admin'])->group(function () {
     Route::post('/sections/{section}/lessons', [LessonController::class, 'store'])->name('lesson.store');
     Route::put('/lessons/{lesson}', [LessonController::class, 'update'])->name('lessons.update');
     Route::delete('/lessons/{lesson}', [LessonController::class, 'destroy'])->name('lessons.destroy');
+
+    Route::post('/courses/{course}/grant-access', [EnrollmentController::class, 'grantAccess'])->name('enrollment.grant');
+});
+
+Route::middleware(['auth', 'role:student'])->group(function () {
+    Route::post('/courses/{course}/enroll', [EnrollmentController::class, 'store'])->name('enrollment.store');
+});
+
+Route::middleware(['auth'])->group(function () {
+    Route::get('/courses/{course}/sections', [SectionController::class, 'index'])->name('section.index');
 });
 
 Route::post('/register', [AuthController::class, 'register'])->name('register');
@@ -41,4 +52,4 @@ Route::post('/reset-password', [ForgetPasswordController::class, 'resetPassword'
 
 Route::get('/courses/{course}', [CourseController::class, 'show'])->name('course.show');
 
-Route::get('/courses/{course}/sections', [SectionController::class, 'index'])->name('section.index');
+

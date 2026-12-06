@@ -1,0 +1,30 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/courses/2/sections
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sun, 06 Dec 2026 11:09:12 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6InV6NXZ2d3ozeUhLZmtKNlpoRkNWdXc9PSIsInZhbHVlIjoiaFdoVjRzVUhmRG14VitNc1Fxd1doWTM5K2oyYk8wSzFjYlozRWlFRnJkV0hkSXN0cUs2czdkSnFBR0JiejQzWTJjcE1VNWUwTGsrRW5taE5IUjZETjFyOHB4a2ZKd0I2Z3QwdUFCQVgyR2RZWnd6TmI4NWp3Zk9TNGxKM09LekIiLCJtYWMiOiJhMWZhZjQ0MDY2OGZiNmE4ODZjZTIxNWQ2YjdlMTI3NjY4NGE2ZDAzNTJhMTgxOWU3M2RhMjA4MjllMWYyNTgwIiwidGFnIjoiIn0%3D; expires=Sun, 06 Dec 2026 13:09:12 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6Ilh3dy90Ly9BQjNDc1pMaCtPVDFaY1E9PSIsInZhbHVlIjoiR3U4WmZpZkNuZGRBUHFzMCtENWlxTjVFRzVZeG1tTVlNZ0p1bDN1aG5DK3NWN1VzY2o0eWNMWGNaUWN0R0xPVklPVnFhQ3U0NU16b2ZDUGdvZHR4eEdXZzRGenBTQzlySnQ4ekNUTUlzWE5ocDZ0ZDFsUlZWOFIrM01oNmpDdi8iLCJtYWMiOiJiYmJkMGRkZmMzMWQ3MTEwOGZlMmQwZDhmMGZlZmJiYWYyMTRlZjUxMjQwYjhmMDc0NjlmY2Y5MzFiNzFiNmEyIiwidGFnIjoiIn0%3D; expires=Sun, 06 Dec 2026 13:09:12 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: "[]"
+order: 2000

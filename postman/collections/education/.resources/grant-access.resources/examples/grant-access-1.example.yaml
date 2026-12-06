@@ -1,0 +1,37 @@
+$kind: http-example
+name: grant-access
+request:
+  url: http://127.0.0.1:8000/courses/2/grant-access
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: json
+    content: "{\r\n    \"student_id\": 1\r\n}"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sun, 06 Dec 2026 10:15:58 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6ImhtYld5UnhzZ3Y1cks1RWQrbW5hb3c9PSIsInZhbHVlIjoiY3hkUlJUS0ppN2lTUnN4OE16MzYvVVhzbWdJcCtQLzlZSHFuaEZSSlJWa3Q3RkpBL3lLZFV5bXBxVjRhRXZaUDY2SHU4TzlybmxMRlBwUWgwTXJCaFpNNDhBdTYyV1JHYlcxeWRtNlZWcUVHczZCSDhpOENlUVlubGlTK1dsN3YiLCJtYWMiOiJjYTU2MzZlMGE0M2I0N2YzOGQ0NzM1ZDNmZGQ1NGM0NzE0MWNmYzJkYmUyZDI4ODhkM2E2OTM5YTI4M2JiNTI2IiwidGFnIjoiIn0%3D; expires=Sun, 06 Dec 2026 12:15:58 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IkNuRjN4RGlKSi9oMlJoTlVPa1EySUE9PSIsInZhbHVlIjoiUkRiRkg1UVNjcTNrWFlBeHhFQi9QRUp6K3NpNHFKUWVIaVNLb3BPSVRldmgwYzduNHBRNExtL1ZWNFI5QWJ0SWNySTd2aTFmcDc2Tk54ajhOaGF1a1IxdFhUbVkycG5nd1E0czFCSVU2OEZXdFFSbzdNNWFndXJtL1I4SUlhaGgiLCJtYWMiOiI2YzI0YjBhZjgwZDc1Zjc0ODgyNjBmZjQ3NjU4ZmU0YmE0N2NkMzY2N2M1ZWJlZjEyODViMTEzODYwZWU1YWY5IiwidGFnIjoiIn0%3D; expires=Sun, 06 Dec 2026 12:15:58 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Access granted successfully"
+      }
+order: 2000

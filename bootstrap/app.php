@@ -27,7 +27,8 @@ return Application::configure(basePath: dirname(__DIR__))
             'courses/*/sections',
             'sections/*/lessons',
             'sections/*',
-            'lessons/*'
+            'lessons/*',
+            '/courses/*/enroll'
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {

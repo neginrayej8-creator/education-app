@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://127.0.0.1:8000/courses/3/enroll
+method: POST
+examples: .resources/storeEnroll.resources/examples
+order: 20000

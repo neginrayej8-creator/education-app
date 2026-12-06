@@ -1,0 +1,10 @@
+$kind: http-request
+url: http://127.0.0.1:8000/courses
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: ""
+examples: .resources/storeCourse.resources/examples
+order: 21000

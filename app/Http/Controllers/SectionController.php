@@ -10,13 +10,29 @@ use Illuminate\Support\Facades\Storage;
 class SectionController extends Controller
 {
 
-    public function index(Course $course)
+    public function index(Request $request, Course $course)
     {
-        $section = $course->sections()->get();
+        $user = $request->user();
 
-        return response()->json($section);
+        if ($user->role == 'teacher' && $course->teacher_id != $user->id) {
+            return response()->json([
+                'message' => 'Access denied'
+            ], 403);
+        }
+
+        if ($user->role == 'student') {
+            $enrollment = $course->enrollments()->where('student_id', $user->id)->first();
+        }
+
+        if (!$enrollment) {
+            return response()->json([
+                'message' => 'You are not enrolled in this course'
+            ], 403);
+        }
+
+        return response()->json($course->sections()->get());
     }
-
+    
     public function store(Request $request, Course $course)
     {
 

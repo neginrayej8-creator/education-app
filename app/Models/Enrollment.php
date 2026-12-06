@@ -6,6 +6,10 @@ use Illuminate\Database\Eloquent\Model;
 
 class Enrollment extends Model
 {
+    protected $fillable = [
+        'student_id',
+        'granted_by'
+    ];
     public function student()
     {
         return $this->belongsTo(User::class, 'student_id');
@@ -13,6 +17,6 @@ class Enrollment extends Model
 
     public function course()
     {
-        return $this->belongsTo(Course::class,'course_id');
+        return $this->belongsTo(Course::class, 'course_id');
     }
 }
