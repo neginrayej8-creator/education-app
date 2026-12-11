@@ -21,24 +21,26 @@ class SectionController extends Controller
         }
 
         if ($user->role == 'student') {
-            $enrollment = $course->enrollments()->where('student_id', $user->id)->first();
-        }
+            $enrollment = $course->enrollments()
+                ->where('student_id', $user->id)
+                ->first();
 
-        if (!$enrollment) {
-            return response()->json([
-                'message' => 'You are not enrolled in this course'
-            ], 403);
+            if (!$enrollment) {
+                return response()->json([
+                    'message' => 'You are not enrolled in this course'
+                ], 403);
+            }
         }
 
         return response()->json($course->sections()->get());
     }
-    
+
     public function store(Request $request, Course $course)
     {
 
         $request->validate([
             'title' => 'required|string|min:4',
-            'description' => 'string|nullable',
+            'description' => 'nullable|string',
             'order' => 'required|integer|min:1'
         ]);
 
@@ -61,7 +63,7 @@ class SectionController extends Controller
     {
         $request->validate([
             'title' => 'sometimes|required|string|min:4',
-            'description' => 'sometimes|string|nullable',
+            'description' => 'sometimes|nullable|string',
             'order' => 'sometimes|required|integer|min:1'
         ]);
 

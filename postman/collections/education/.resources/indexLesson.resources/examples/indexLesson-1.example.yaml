@@ -1,0 +1,42 @@
+$kind: http-example
+name: indexLesson
+request:
+  url: http://127.0.0.1:8000/sections/4/lessons
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 07 Dec 2026 07:00:57 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6Ik1PRDI1TE5GTk1scG1vVUI2WVRqR1E9PSIsInZhbHVlIjoiazVTTStCY2F2UE9NTkRPbXY5WGhpbkE3ZS9uNGdsNmRJak0wczMxL2dsSTlQZk4wanIrWnFDWjF6R0R1NHR5ZDBtTW9DZU5JWWNqVmpMNEhMcXBTSmVIZmZuOWU0azNIQU0vMVZzbDZrTWZCdkhoT1JNdHd1SkQycnRJa2JjcXUiLCJtYWMiOiJkMDg3NTNjNDJmOGE5ZTBjMzAxYTE2YWVlZDZjMGM4Y2I5ZjYwNGE4M2Y4N2IyYzJkNjIyZGNhZTBiYjBkODU2IiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 09:00:57 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IlpvT1Z0TnVkVGw3TnB6L0MzLzZTUWc9PSIsInZhbHVlIjoiL2JMWEVWK1c1TjZkTnJHeUo0bFNmOUh2Q0ZiNExuUHhhVVBXbGVFaFg0K0J0UjAyd2xEZmROMU9vRUFzUHFoanhjQ1E2QmlKT2RMWEJrSEdGcVVST3UzdFVIMDJTNWd2emhXYlBXRklDK3ZmTnR2d2x5ck81RURXOS9IZDBZVnIiLCJtYWMiOiIyZmM3ZWM4MDFjNzZmZjhlNGU5ZjQzOWYwZWM3YzRmYmY0N2Q4MjMzY2NjZmM3M2NhZjdlMzY5ZmM3ZGMxZWEyIiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 09:00:57 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      [
+        {
+          "id": 3,
+          "section_id": 4,
+          "title": "پایتون چیست؟",
+          "description": "انچه که درباره پایتون باید بدانیم",
+          "video": null,
+          "file": null,
+          "order": 1,
+          "created_at": null,
+          "updated_at": null
+        }
+      ]
+order: 2000

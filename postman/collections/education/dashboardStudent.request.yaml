@@ -1,0 +1,5 @@
+$kind: http-request
+url: ""
+method: GET
+examples: .resources/dashboardStudent.resources/examples
+order: 25000

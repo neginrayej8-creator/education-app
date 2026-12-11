@@ -9,11 +9,32 @@ use Illuminate\Support\Facades\Storage;
 
 class LessonController extends Controller
 {
-    public function index(Section $section)
+    public function index(Request $request, Section $section)
     {
-        $lesson = $section->lessons()->get();
+        $user = $request->user();
 
-        return response()->json($lesson);
+        $course = $section->course;
+
+        if ($user->role == 'teacher' && $course->teacher_id != $user->id) {
+            return response()->json([
+                'message' => 'Access denied'
+            ], 403);
+        }
+
+        if ($user->role == 'student') {
+            $enrollment = $course->enrollments()->where('student_id', $user->id)->first();
+
+
+            if (!$enrollment) {
+                return response()->json([
+                    'message' => 'You are not enrolled in this course'
+                ], 403);
+            }
+        }
+
+
+
+        return response()->json($section->lessons()->get());
     }
 
     public function store(Request $request, Section $section)
@@ -120,5 +141,61 @@ class LessonController extends Controller
         return response()->json([
             'message' => 'Lesson deleted successfully'
         ], 200);
+    }
+
+    public function downloadVideo(Request $request, Lesson $lesson)
+    {
+        $user = $request->user();
+        $course = $lesson->section->course;
+
+        if ($user->role == 'teacher' && $course->teacher_id != $user->id) {
+            return response()->json([
+                'message' => 'Access denied'
+            ], 403);
+        }
+
+        if ($user->role == 'student') {
+            $enrollment = $course->enrollments()->where('student_id', $user->id)->first();
+
+            if (!$enrollment) {
+                return response()->json([
+                    'message' => 'You are not enrolled in this course'
+                ], 403);
+            }
+        }
+
+        if (!$lesson->video || !Storage::exists($lesson->video)) {
+            return response()->json(['message' => 'Video not found'], 404);
+        }
+
+        return Storage::download($lesson->video);
+    }
+
+    public function downloadFile(Request $request, Lesson $lesson)
+    {
+        $user = $request->user();
+        $course = $lesson->section->course;
+
+        if ($user->role == 'teacher' && $course->teacher_id != $user->id) {
+            return response()->json([
+                'message' => 'Access denied'
+            ], 403);
+        }
+
+        if ($user->role == 'student') {
+            $enrollment = $course->enrollments()->where('student_id', $user->id)->first();
+
+            if (!$enrollment) {
+                return response()->json([
+                    'message' => 'You are not enrolled in this course'
+                ], 403);
+            }
+        }
+
+        if (!$lesson->file || !Storage::exists($lesson->file)) {
+            return response()->json(['message' => 'File not found'], 404);
+        }
+
+        return Storage::download($lesson->file);
     }
 }

@@ -1,0 +1,107 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/teacher/dashboard
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 07 Dec 2026 10:22:40 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlVUUVN3WGpKSitBRXlZc1RaeUl3b2c9PSIsInZhbHVlIjoiQTl4K24rOFVqUmNZaitMdFpScy9Fekw0UkpoS0NqaUtZTHl4MzNYZnoxRTdTR0FSamQrR1IySmxEb1FBMUllZFpWdzF4cnhob2NSS1pvOU96R1NhaXFIRFBqNmZTd0lMZUVIdXF1YjNJbGJ6OTljY2hxSEVuaTl6TmJxakoya0kiLCJtYWMiOiIwMzhkZWY2MWQzNGMxOGU2OGM1NGNiOGYyZDUyNjQzOTU3YmNiYWEyMDU5MzVkMmY4NjBjYzcyOTc5MDQ4ZGM0IiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 12:22:40 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IjNNUGp5ZHJSNGRkdlgxSzZaYzlVd0E9PSIsInZhbHVlIjoiRlN1VlQ5ajZKaHVoOVZGOUJJZHoydjJiTURRRURaNDFqdFVnSzk1WTY5d3k4bGg1STNYQy95OWhOdVY1S050T1Z4cEJmQ2s3Q2JCNFo4OWQxZk1oSUxtTXZMczhyb0RWZlVBQzRoWTBUZjFHVTlZZUZuQmdlaFE1VlhKVjFFTWEiLCJtYWMiOiIwNTQyMTAwZTE1Y2UyMDM1ZWZkZjFiNmRiNzE2MTZmNDBkZjM1NGQ2MWM2MDI0MTE5OTQzOWY4MWJmODg0ZWRkIiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 12:22:40 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "user": {
+          "name": "Negin",
+          "email": "negin@example.com"
+        },
+        "courses": [
+          {
+            "id": 2,
+            "teacher_id": 2,
+            "title": "PHP Course",
+            "description": "PHP Course",
+            "price": "150.00",
+            "cover_image": "images/1795968735_دنبال-بهترین-لپ-تاب-های-گیمینگ-2022-گلدن-آفر.jpg",
+            "created_at": "2026-11-29T16:12:17.000000Z",
+            "updated_at": "2026-11-29T16:12:17.000000Z",
+            "sections": [
+              {
+                "id": 5,
+                "course_id": 2,
+                "title": "فصل اول",
+                "description": "آشنایی با پی اچ پی",
+                "order": 1,
+                "created_at": null,
+                "updated_at": null,
+                "lessons": [
+                  {
+                    "id": 4,
+                    "section_id": 5,
+                    "title": "پی اچ پی چیست؟",
+                    "description": "انچه درباره پی اچ پی باید بدانیم",
+                    "video": null,
+                    "file": null,
+                    "order": 1,
+                    "created_at": null,
+                    "updated_at": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "teacher_id": 2,
+            "title": "آموزش مقدماتی پایتون",
+            "description": "در این دوره با مفاهیم پایه برنامه نویسی پایتون، متغیرها، شرط ها، حلقه ها و توابع آشنا می شوید.",
+            "price": "0.00",
+            "cover_image": "images/1796542685_xbox-acquisition-upsell.jpg",
+            "created_at": "2026-12-06T07:38:06.000000Z",
+            "updated_at": "2026-12-06T07:38:06.000000Z",
+            "sections": [
+              {
+                "id": 4,
+                "course_id": 3,
+                "title": "فصل اول",
+                "description": "آشنایی با پاییون",
+                "order": 1,
+                "created_at": null,
+                "updated_at": null,
+                "lessons": [
+                  {
+                    "id": 3,
+                    "section_id": 4,
+                    "title": "پایتون چیست؟",
+                    "description": "انچه که درباره پایتون باید بدانیم",
+                    "video": null,
+                    "file": "files/M80KneDwUGfLxyLpNpEiv6uecdrk1YzlDLuKNsDX.pdf",
+                    "order": 1,
+                    "created_at": null,
+                    "updated_at": "2026-12-07T09:11:34.000000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "courses_count": 2
+      }
+order: 1000

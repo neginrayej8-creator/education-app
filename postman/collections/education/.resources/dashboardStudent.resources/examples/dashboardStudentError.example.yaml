@@ -1,0 +1,33 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/student/dashboard
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 401
+  statusText: Unauthorized
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Tue, 08 Dec 2026 12:44:50 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlpWU2YzMk5rbk9GOVY0bUN5WVVqVXc9PSIsInZhbHVlIjoiSWZMQ2hBSXIrK3ZGQlRqcVAwWmZKNEVuTlZ2aWVlNldnZitONEZVOHVCNmpFai83eURDMWNnV3Q5cFFQSkp5U21jbkliL2RJMWNtdENnM0pDZDA3OXZwbnEzQTcyOGJhVE55Tm1UQ0RVMGtjbTVvN1N4aWl0RHMwcC9uQ1NmbHoiLCJtYWMiOiJjYTA3MWZmZDgzYzdkZDZjODAxODc2ZjBlYjRiZWM0YmJiNjZlNTMyZGJmZGEwMTUxYWNkYmI0YWQ0OGQyOGRmIiwidGFnIjoiIn0%3D; expires=Tue, 08 Dec 2026 14:44:50 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IkpTbEJhR0diNGhGRkFscjZJa2NkZHc9PSIsInZhbHVlIjoicVkxaU1zV0hqb25rYVVNeGR5NzIraGliWTBKU3RSdkdxdEo1SUdEcXJvTnIwMWF4OVlxZHhVSDRzSlJHWUYxMDJmWTUyaDlwVjhnU21xWTJmRkxUNTlEallKakVTVVdieFF6TlhSYW9qOGU0M0xtdllpbWhzWGN6VUgzOWRETnciLCJtYWMiOiJhMzkwYjYzNjM0YmY2YjYyYmM4MjFiNzJmZDE3Y2Y5MzRlZGY1ZDY1OTI0NjlhODk3YzU5YWZkNDE5NmMyMDhlIiwidGFnIjoiIn0%3D; expires=Tue, 08 Dec 2026 14:44:50 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Unauthenticated."
+      }
+order: 2000

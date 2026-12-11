@@ -45,7 +45,7 @@ class EnrollmentController extends Controller
         }
 
         $request->validate([
-            'student_id' => 'required|exists:users,id'
+            'student_id' => 'required|integer|exists:users,id'
         ]);
 
         $student = User::where('id', $request->student_id)->where('role', 'student')->first();

@@ -1,0 +1,31 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/lessons/3/video
+  method: GET
+response:
+  statusCode: 404
+  statusText: Not Found
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 07 Dec 2026 09:14:21 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IkhJUWVLbDVCZ1JLc1ByZlQxRW5QV3c9PSIsInZhbHVlIjoiYTZTK2dWcUFtL1pOZS9RSW9aUTRrMWdEN1RTZlU3Y3JrTVBQVFdUZHppUmplbmRaU25JMjlITWNKT2l4K2FFTVdNQk1Sa2g4d2x4Z085d2s0cllIV29aSm16ZTNwb2FpS1ZVNzQ3Q3VkbU1iTHkxTEJncXJBKytGTFRJTm5CUEIiLCJtYWMiOiIzOWY5YjcxMzU1ZGI4MTYwNTM0NjVhZDc0ZTVhOTBkZjBiZWYxZTc2MjM2MTk1NDlmNWM5ODFiMGVjNjYzN2E3IiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 11:14:21 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IkgyMzNQaXV5WXdyWUh0YS9iSEZHK3c9PSIsInZhbHVlIjoiTHcwWUdoMGVHNlR2Qi9pNDJuV0ZLS3pQc2VMZ2JKMEM0c284cHlrdzlOSDFkWDlSRFMvSi96a3YxMzB0NXUrQmR4VnpIYnF4ZEpJT01UTFNrV3pla0h4bmFleFVvN21RVENoanRlY251RTFLL3locXJodCsyQjBBRW1JRGN6SXMiLCJtYWMiOiI3ZTUzMzk4MzAwNmU5YzBhMGQyMjY2ZDdlOGU3NjBiMjRhM2M2MzUyZTU2YjQzMjg3MDZhMGVhZjk2NDk3NjY0IiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 11:14:21 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Video not found"
+      }
+order: 1000

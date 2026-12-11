@@ -1,0 +1,103 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/admin/dashboard
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 07 Dec 2026 10:29:41 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6InFXOTJBayszTjJ4YXBhNXRNUllmanc9PSIsInZhbHVlIjoiT1dYWldmeXdJUVVoZWFjMnhrbzhxcUVMaHpvNWgvVTNDaU1neTkwaUkwdW8wa3BoWXh3dDdyMkliS2dudTYxVTlXdFZqMWwzMFBOMU51dlMvY1RTNVVkb2Z6UGdYMk9uNng3UytVNEx6UlJ4QkpJbitkcU94N2IrQnlseG45VmwiLCJtYWMiOiIzOTU4YzYyNGQ2NDc3MzIwODhhOTNhZjRkNGFhY2JhN2MwNmU1NDA5OTdhZGY5ODI1Y2FjOTgzNjcxMzlmOWJmIiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 12:29:41 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6ImxPTVhFbjhFa3N3R3p3M3JVRytLMnc9PSIsInZhbHVlIjoiMHVZYjF0QzQ5ZmJwN0RZdWtPd1RGVW9ZN0VySzJMR2lMWlV3Vm5TNG1XWmNuYnQ4WlBpYm5JcGtiUlVYSkpiOENtVzhUNndoeGJDYmhTRHgrUm5mSW9zemxFRUhrek1jWUZ1Z1BHc0NZYTV0NXJ6SlEyVGdzNkpBZ2dURVJnSjUiLCJtYWMiOiI3Y2QxYmYyOTk1MjRmZmZlOWI2NzJlMDAxMWYxMjhjNTU2ZGU5YzY0MGJmMzNkZTc5NmNiODcxNjljMTU4NzUxIiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 12:29:41 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "users_count": 5,
+        "students_count": 2,
+        "teachers_count": 2,
+        "courses_count": 2,
+        "users": [
+          {
+            "id": 1,
+            "name": "Ali",
+            "email": "ali@example.com",
+            "email_verified_at": null,
+            "role": "student",
+            "created_at": "2026-11-23T06:52:01.000000Z",
+            "updated_at": "2026-11-23T06:52:01.000000Z"
+          },
+          {
+            "id": 2,
+            "name": "Negin",
+            "email": "negin@example.com",
+            "email_verified_at": "2026-11-28T07:19:38.000000Z",
+            "role": "teacher",
+            "created_at": "2026-11-28T07:13:18.000000Z",
+            "updated_at": "2026-11-28T07:19:38.000000Z"
+          },
+          {
+            "id": 3,
+            "name": "Reza",
+            "email": "reza@example.com",
+            "email_verified_at": "2026-11-28T09:03:34.000000Z",
+            "role": "student",
+            "created_at": "2026-11-28T09:02:38.000000Z",
+            "updated_at": "2026-11-28T15:56:10.000000Z"
+          },
+          {
+            "id": 4,
+            "name": "Sara",
+            "email": "sara@example.com",
+            "email_verified_at": "2026-11-29T16:06:27.000000Z",
+            "role": "admin",
+            "created_at": "2026-11-29T16:00:47.000000Z",
+            "updated_at": "2026-11-29T16:06:27.000000Z"
+          },
+          {
+            "id": 5,
+            "name": "Zahra",
+            "email": "zahra@example.com",
+            "email_verified_at": "2026-11-30T09:13:06.000000Z",
+            "role": "teacher",
+            "created_at": "2026-11-30T09:12:07.000000Z",
+            "updated_at": "2026-11-30T09:13:06.000000Z"
+          }
+        ],
+        "courses": [
+          {
+            "id": 2,
+            "teacher_id": 2,
+            "title": "PHP Course",
+            "description": "PHP Course",
+            "price": "150.00",
+            "cover_image": "images/1795968735_دنبال-بهترین-لپ-تاب-های-گیمینگ-2022-گلدن-آفر.jpg",
+            "created_at": "2026-11-29T16:12:17.000000Z",
+            "updated_at": "2026-11-29T16:12:17.000000Z"
+          },
+          {
+            "id": 3,
+            "teacher_id": 2,
+            "title": "آموزش مقدماتی پایتون",
+            "description": "در این دوره با مفاهیم پایه برنامه نویسی پایتون، متغیرها، شرط ها، حلقه ها و توابع آشنا می شوید.",
+            "price": "0.00",
+            "cover_image": "images/1796542685_xbox-acquisition-upsell.jpg",
+            "created_at": "2026-12-06T07:38:06.000000Z",
+            "updated_at": "2026-12-06T07:38:06.000000Z"
+          }
+        ]
+      }
+order: 1000

@@ -25,8 +25,8 @@ class CourseController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'title' => 'required|min:4',
-            'description' => 'required|min:4',
+            'title' => 'required|string|min:4',
+            'description' => 'required|string|min:4',
             'price' => 'required|numeric|min:0',
             'cover_image' => 'nullable|max:5000|image'
         ]);
@@ -71,8 +71,8 @@ class CourseController extends Controller
     public function update(Request $request, Course $course)
     {
         $request->validate([
-            'title' => 'sometimes|required|min:4',
-            'description' => 'sometimes|required|min:4',
+            'title' => 'sometimes|required|string|min:4',
+            'description' => 'sometimes|required|string|min:4',
             'price' => 'sometimes|required|numeric|min:0',
             'cover_image' => 'sometimes|nullable|max:5000|image'
         ]);

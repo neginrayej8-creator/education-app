@@ -1,0 +1,75 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/student/dashboard
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Mon, 07 Dec 2026 10:03:25 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IjRZMzU1ZUx2c2ZJSXJRY2duamk5SEE9PSIsInZhbHVlIjoiUDI2RUtaMUhSZDVCejNuMnphM0xCNXFnZ3pkZzJVUkFFdXY2NWF0cjBUTG9VL2hEYlhJNHhsTUdWVDVSM0RrQ1o2T3lYMGNZRjQwTXNzOE04MlVQZk5IWTFCMEtFUXR4WFJndVZmQ0czQmo3ZnV5bVRRMWl5ZWpsNzZXNmNpN0giLCJtYWMiOiI3MWUzNWM4NWY1YjNjMTVjYTQ4MmI5M2JlYjRmMjc1OTc5MDY4ZWIyYjcxNTgzZjRkYWVkMTJkOTZhOGEzMGU4IiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 12:03:25 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6IkEyMzUvUEEwcXlkS3MvZWRRaTFlTHc9PSIsInZhbHVlIjoiNXlvUHlpT2U1SnZ0d2d0Y1l2eVdXZ1BzNlBIekJUQzlrZ2lWMHM5YlpDV2lJWjVUZjZaS21PS1J0OFRkTmZBUndFVmN0VGNkU1dtY0hBZEZRSHlwRzc2Rk1meHBwOERJNTRkeDRCZkxuNElDS1NSdFYrSUJhTlFYZWFnL2NrU3MiLCJtYWMiOiI2OTJmZmJiYjkxZGFmYjU4MDlhZTRjMmQyMTk0YzllOWI3ODdhNzQ0NGE1MzNhNzQ4MDJlMjU2Y2RkOGQ3Nzg0IiwidGFnIjoiIn0%3D; expires=Mon, 07 Dec 2026 12:03:25 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "user": {
+          "name": "Reza",
+          "email": "reza@example.com"
+        },
+        "courses": [
+          {
+            "id": 1,
+            "student_id": 3,
+            "course_id": 3,
+            "granted_by": null,
+            "created_at": "2026-12-06T07:42:03.000000Z",
+            "updated_at": "2026-12-06T07:42:03.000000Z",
+            "course": {
+              "id": 3,
+              "teacher_id": 2,
+              "title": "آموزش مقدماتی پایتون",
+              "description": "در این دوره با مفاهیم پایه برنامه نویسی پایتون، متغیرها، شرط ها، حلقه ها و توابع آشنا می شوید.",
+              "price": "0.00",
+              "cover_image": "images/1796542685_xbox-acquisition-upsell.jpg",
+              "created_at": "2026-12-06T07:38:06.000000Z",
+              "updated_at": "2026-12-06T07:38:06.000000Z"
+            }
+          },
+          {
+            "id": 2,
+            "student_id": 3,
+            "course_id": 2,
+            "granted_by": 4,
+            "created_at": "2026-12-06T10:07:53.000000Z",
+            "updated_at": "2026-12-06T10:07:53.000000Z",
+            "course": {
+              "id": 2,
+              "teacher_id": 2,
+              "title": "PHP Course",
+              "description": "PHP Course",
+              "price": "150.00",
+              "cover_image": "images/1795968735_دنبال-بهترین-لپ-تاب-های-گیمینگ-2022-گلدن-آفر.jpg",
+              "created_at": "2026-11-29T16:12:17.000000Z",
+              "updated_at": "2026-11-29T16:12:17.000000Z"
+            }
+          }
+        ],
+        "courses_count": 2
+      }
+order: 1000

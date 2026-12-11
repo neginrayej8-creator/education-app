@@ -1,5 +1,5 @@
 $kind: http-request
-url: http://127.0.0.1:8000/sections/1/lessons
+url: http://127.0.0.1:8000/sections/5/lessons
 method: GET
 examples: .resources/indexLesson.resources/examples
 order: 11000
