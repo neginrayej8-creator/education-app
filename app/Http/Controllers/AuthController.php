@@ -49,7 +49,7 @@ class AuthController extends Controller
         });
 
         return response()->json([
-            'message' => 'Registeration success',
+            'message' => 'Registration success',
             'user' => $user
         ], 201);
     }

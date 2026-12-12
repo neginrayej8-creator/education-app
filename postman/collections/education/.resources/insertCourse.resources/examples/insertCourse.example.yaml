@@ -1,0 +1,64 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/courses
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: لاراول
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: دوره مقدماتی لاراول
+        description: ""
+        disabled: false
+      - type: text
+        key: price
+        value: "20000"
+        description: ""
+        disabled: false
+      - type: file
+        key: cover_image
+        src:
+          - postman-cloud:///1f1f5699-48d8-45b0-8c78-3e933d59e1c6
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Fri, 11 Dec 2026 13:51:08 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6InhoRDQ3Q09PNjJ5Z2FrYko4c0pCV3c9PSIsInZhbHVlIjoiSTkrYzZvZ3dTZlNrNm5vUVVKeVNBSHRZQktuNjA1eGZGaStUVWpqWFZJb1JiYWVYWVRFb2ZwRFRQN09vRFI5VlRCM2hRQ0tyMHpGZ1BOZ0pGM3JKanRyaFNHTzErMld4Yi9MelZpNzRSNDk0UFJsb3h0bWJaL2t3QmkvY1BjK2IiLCJtYWMiOiJlMWE2NTNhOTc3MDcxNWY3OWRjNzE5NWRmYzZmNDYwNTRkYmQ1OTQ1NTM2MTYyNGU0NzNkMjRkOGI0YWM4MTliIiwidGFnIjoiIn0%3D; expires=Fri, 11 Dec 2026 15:51:08 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6ImdpUDdKQnN5R2tWMnZwamdrS05ESVE9PSIsInZhbHVlIjoidlZKSnk0MllOOUorY1FHeTNwSjFkRDM1c3Y2akN6RVV0cm5ycjBVR3BjVVQ4c3ZiREFmRnR4Rmo4SjdSd2lCaGgxZUtPdURXUE1XMittU2ZiMGhGUldNTVF0UjhOUWtSa0MxbDV4TDdhR1I1cnphR092OFFJTjE3bS9MMWVKZEIiLCJtYWMiOiJlYmIzNjI0MTQ4NTM0M2EwYmYyNjFjNTdkZjg1OWY1MDJhNjY1ODk0NTU2NjgzYTEwN2Y1ZGFiZGQ1NDg2NjhhIiwidGFnIjoiIn0%3D; expires=Fri, 11 Dec 2026 15:51:08 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "title": "لاراول",
+        "description": "دوره مقدماتی لاراول",
+        "price": "20000",
+        "cover_image": "images/1796997066_windows-11-minimal-windows-logo-5k-8k-7680x4320-7381.png",
+        "teacher_id": 6,
+        "updated_at": "2026-12-11T13:51:08.000000Z",
+        "created_at": "2026-12-11T13:51:08.000000Z",
+        "id": 4
+      }
+order: 2000

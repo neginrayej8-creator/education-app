@@ -1,0 +1,54 @@
+$kind: http-example
+name: register
+request:
+  url: http://127.0.0.1:8000/register
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: json
+    content: "{\r
+
+      \    \"name\": \"Ahmad\",\r
+
+      \    \"email\": \"ahmad@example.com\",\r
+
+      \    \"password\": \"22222222\",\r
+
+      \    \"password_confirmation\": \"22222222\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Fri, 11 Dec 2026 13:32:02 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6ImxiZkdVYW80Qy80RTNoSWZpSTVRamc9PSIsInZhbHVlIjoiN09xNDNTQWU2bGxSQUY2U1k0LzdtVDhmMWdTc0VZMW1aN3NNbXZVZHU1MWtUS0JoTmdVbmxDTFVMeDh5UEFjelNZelR6eDlXaEoyNktFSzlYUHNQTmR4VTV3NXNQK2ZUYUtkRDZ3dkhnZlF1QUw2VmFScDUwa05iaW1SMmZ1aE8iLCJtYWMiOiI3YTVjNjI0YzgwOWQwZDE1MTg5YjNmMWVlMWVhMmUzNzdkMmFmOGQ2M2M2ZWNmNWY3ODI5MTU4Yzc5N2QzMDNmIiwidGFnIjoiIn0%3D; expires=Fri, 11 Dec 2026 15:32:02 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6Ilp0UjBQdllVd0lUY1ptUTRNRTljNUE9PSIsInZhbHVlIjoiQnhMaWtQMWpTZmhvT2RwVU91SWFLWW00aGZ4NHRwMGhqZ0FBUkFsUDVqSHpJK29QdlRwd0FHU2I4dVpBWDMyeWxNNm9oVDcwVHA2eWNIWW1FVmRacTJuRVc0MFZyVjhkUDBldzc0Ynh1cmhsN2Qrd05pWDd4Z3ViamF1R0lYRHMiLCJtYWMiOiI0NDFkNGMyMDk0ZmNiYmNlNGU1MDExYjdiYmFkZTljMmY4MDAyZWJjODNlN2UwZjNjZjA3MzhjZDI1ZDNhZjU1IiwidGFnIjoiIn0%3D; expires=Fri, 11 Dec 2026 15:32:02 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Registeration success",
+        "user": {
+          "name": "Ahmad",
+          "email": "ahmad@example.com",
+          "updated_at": "2026-12-11T13:31:49.000000Z",
+          "created_at": "2026-12-11T13:31:49.000000Z",
+          "id": 6
+        }
+      }
+order: 3000

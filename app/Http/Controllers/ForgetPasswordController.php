@@ -19,9 +19,15 @@ class ForgetPasswordController extends Controller
 
         $email = DB::table('password_reset_tokens')->where('email', $request->email)->first();
         if ($email) {
-            return response()->json([
-                'message' => 'Password forgotten email has already been sent'
-            ], 409);
+            if (Carbon::parse($email->created_at)->addMinutes(30) > now()) {
+                return response()->json([
+                    'message' => 'Password reset email has already been sent'
+                ], 409);
+            }
+
+            DB::table('password_reset_tokens')
+                ->where('email', $request->email)
+                ->delete();
         }
 
         $token = str()->random(64);
@@ -44,10 +50,10 @@ class ForgetPasswordController extends Controller
 
     public function resetPassword(Request $request)
     {
-        $request->validate(([
+        $request->validate([
             'token' => 'required',
             'password' => 'required|confirmed|min:8'
-        ]));
+        ]);
 
         $password_reset = DB::table('password_reset_tokens')->where([
             'token' => $request->token
