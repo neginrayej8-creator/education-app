@@ -28,7 +28,12 @@ class DashboardController extends Controller
     {
         $user = $request->user();
 
-        $courses = $user->courses()->with('sections.lessons')->get();
+        $courses = $user->courses()
+            ->with([
+                'sections.lessons',
+                'enrollments.student:id,name'
+            ])
+            ->get();
 
         return response()->json([
             'user' => [

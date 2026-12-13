@@ -1,0 +1,52 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/login
+  method: POST
+  headers:
+    Accept: "\tapplication/json"
+    Content-Type: "\tapplication/json"
+  body:
+    type: json
+    content: "{\r
+
+      \    \"email\": \"negin@example.com\",\r
+
+      \    \"password\": \"87654321\"\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Host
+      value: 127.0.0.1:8000
+    - key: Connection
+      value: close
+    - key: X-Powered-By
+      value: PHP/8.2.12
+    - key: Cache-Control
+      value: no-cache, private
+    - key: Date
+      value: Sun, 13 Dec 2026 06:20:04 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6Ikdwemplbkc3MjV6QUM4YjFwTGFzOHc9PSIsInZhbHVlIjoiRWlaeXNuazVTazhkOXNOWVhiM1lVeVI2YmVUcGpuU2todUMzTGtDSWljTjMybzgyQTJvak9oMGVtRGtJUnpKSEo0NlpadE4zYmdhYitYZlRjQURXb3J0aWc5ejhIaW5BVWFCTCtKUS9oaEtiRXhCc0FrVjBRSE90ZktXaXZCYTUiLCJtYWMiOiIwNDg4YThiNjUwOGY1OGMwMDE0MjJkZWNlMjY4YjA0ODQyNmYzYjY3ZTA3OWJhMGQ3ZmNmMjQ5M2MwMDQzMjdkIiwidGFnIjoiIn0%3D; expires=Sun, 13 Dec 2026 08:20:04 GMT; Max-Age=7200; path=/; samesite=lax
+    - key: Set-Cookie
+      value: laravel-session=eyJpdiI6InU1Rk1qZzVrZHI5WTNoMExvVGFNUVE9PSIsInZhbHVlIjoiVUFmVVRtaTF3S29rK2hFaGVOb0Q3MHlCU0lXdTBQYjNPWmgyaVBZM081QmFHQ1NWTm92cmt3c0x5UCthNFk3bjhyUm96Skg5N3U3a0pVNXdVbWlNSFh3Q3BRK1ZZUmxXZitqK3BHL3NSQjU5TE1uRFd4TGYrOHZPQlcvMkRGb0oiLCJtYWMiOiI4MzE2ZDc1NjFiMWRlZjQ0ZTc0NWU2MzEwZGYzZTc4OTY5YWFiZjBiOTAwYzZmM2FhYmIzMWY1Njc5NDU0NWZhIiwidGFnIjoiIn0%3D; expires=Sun, 13 Dec 2026 08:20:04 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Login successful",
+        "user": {
+          "id": 2,
+          "name": "Negin",
+          "email": "negin@example.com",
+          "email_verified_at": "2026-11-28T07:19:38.000000Z",
+          "role": "teacher",
+          "created_at": "2026-11-28T07:13:18.000000Z",
+          "updated_at": "2026-11-28T07:19:38.000000Z"
+        }
+      }
+order: 7000
