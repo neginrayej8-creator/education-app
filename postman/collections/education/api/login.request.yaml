@@ -1,0 +1,16 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/login
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"negin@example.com\",\r
+
+    \  \"password\": \"87654321\"\r
+
+    }"
+examples: .resources/login.resources/examples
+order: 1000

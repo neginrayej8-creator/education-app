@@ -1,1 +1,17 @@
 $kind: collection
+variables:
+  - key: auth_secret_0ick
+    secret: true
+    disabled: false
+  - key: auth_secret_097j
+    secret: true
+    disabled: false
+  - key: auth_secret_0f5t
+    secret: true
+    disabled: false
+  - key: auth_secret_15c3
+    secret: true
+    disabled: false
+  - key: auth_secret_02jx
+    secret: true
+    disabled: false

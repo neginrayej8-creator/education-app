@@ -1,0 +1,22 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/courses/5/sections
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"فصل اول\",\r
+
+    \    \"description\": \"فصل اول دوره هوش مصنوعی\",\r
+
+    \    \"order\": 1\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_0ick}}"
+examples: .resources/insertSection.resources/examples
+order: 8000

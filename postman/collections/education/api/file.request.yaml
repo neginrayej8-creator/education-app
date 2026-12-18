@@ -1,0 +1,10 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/lessons/6/file
+method: GET
+headers:
+  Accept: application/json
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_02jx}}"
+order: 17000

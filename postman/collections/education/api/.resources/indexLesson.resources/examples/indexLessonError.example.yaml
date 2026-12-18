@@ -1,0 +1,24 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/sections/6/lessons
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 401
+  statusText: Unauthorized
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.12
+    Cache-Control: no-cache, private
+    Date: Fri, 18 Dec 2026 09:32:18 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Unauthenticated."
+      }
+order: 2000

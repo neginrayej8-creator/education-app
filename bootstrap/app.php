@@ -15,23 +15,6 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->alias([
             'role' => \App\Http\Middleware\CheckRole::class,
         ]);
-        $middleware->validateCsrfTokens(except: [
-            'register',
-            'login',
-            'verify-email',
-            'logout',
-            'forget-password',
-            'reset-password',
-            'courses',
-            'courses/*',
-            'courses/*/sections',
-            'sections/*/lessons',
-            'sections/*',
-            'lessons/*',
-            '/courses/*/enroll',
-            '/lessons/*/video',
-            '/lessons/*/file'
-        ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //

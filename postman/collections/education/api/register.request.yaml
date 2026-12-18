@@ -1,0 +1,20 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/register
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Marzi\",\r
+
+    \    \"email\": \"marzi@example.com\",\r
+
+    \    \"password\": \"10101010\",\r
+
+    \    \"password_confirmation\": \"10101010\"\r
+
+    }"
+examples: .resources/register.resources/examples
+order: 2000

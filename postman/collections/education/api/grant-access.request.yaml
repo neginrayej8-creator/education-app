@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/courses/4/grant-access
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r\n    \"student_id\": 7\r\n}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_15c3}}"
+examples: .resources/grant-access.resources/examples
+order: 16000

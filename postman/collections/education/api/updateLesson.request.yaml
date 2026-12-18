@@ -1,0 +1,25 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/lessons/6
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: formdata
+  content:
+    - type: text
+      key: _method
+      value: PUT
+      description: ""
+      disabled: false
+    - type: file
+      key: file
+      src:
+        - postman-cloud:///1f1fac21-fa87-4850-8c4b-a08391dcea78
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_097j}}"
+examples: .resources/updateLesson.resources/examples
+order: 11000

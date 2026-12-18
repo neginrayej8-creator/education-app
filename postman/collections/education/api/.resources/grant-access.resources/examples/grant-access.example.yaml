@@ -1,0 +1,27 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/courses/4/grant-access
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: json
+    content: "{\r\n    \"student_id\": 7\r\n}"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.12
+    Cache-Control: no-cache, private
+    Date: Fri, 18 Dec 2026 12:08:48 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Access granted successfully"
+      }
+order: 1000

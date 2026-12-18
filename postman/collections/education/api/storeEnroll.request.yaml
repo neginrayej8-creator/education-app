@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/courses/4/enroll
+method: POST
+headers:
+  - key: Accept
+    value: application/json
+    disabled: false
+    description: ""
+  - key: ""
+    value: ""
+    disabled: true
+    description: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_0f5t}}"
+examples: .resources/storeEnroll.resources/examples
+order: 15000

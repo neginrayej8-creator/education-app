@@ -1,0 +1,33 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/courses
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: title
+      value: هوش مصنوعی
+      description: ""
+      disabled: false
+    - type: text
+      key: description
+      value: دوره مقدماتی هوش مصنوعی
+      description: ""
+      disabled: false
+    - type: text
+      key: price
+      value: "0"
+      description: ""
+      disabled: false
+    - type: file
+      key: cover_image
+      src:
+        - postman-cloud:///1f1f97a1-615f-44a0-9b3e-e11282973f92
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_0ick}}"
+examples: .resources/insertCourse.resources/examples
+order: 6000

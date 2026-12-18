@@ -1,0 +1,24 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/courses/5
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: formdata
+  content:
+    - type: text
+      key: _method
+      value: PUT
+      description: ""
+      disabled: false
+    - type: text
+      key: description
+      value: دوره هوش منصوعی
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_0ick}}"
+examples: .resources/updateCourse.resources/examples
+order: 7000

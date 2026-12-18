@@ -1,0 +1,141 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/admin/dashboard
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.12
+    Cache-Control: no-cache, private
+    Date: Fri, 18 Dec 2026 12:25:13 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "users_count": 8,
+        "students_count": 3,
+        "teachers_count": 4,
+        "courses_count": 4,
+        "users": [
+          {
+            "id": 1,
+            "name": "Ali",
+            "email": "ali@example.com",
+            "email_verified_at": null,
+            "role": "student",
+            "created_at": "2026-11-23T06:52:01.000000Z",
+            "updated_at": "2026-11-23T06:52:01.000000Z"
+          },
+          {
+            "id": 2,
+            "name": "Negin",
+            "email": "negin@example.com",
+            "email_verified_at": "2026-11-28T07:19:38.000000Z",
+            "role": "teacher",
+            "created_at": "2026-11-28T07:13:18.000000Z",
+            "updated_at": "2026-11-28T07:19:38.000000Z"
+          },
+          {
+            "id": 3,
+            "name": "Reza",
+            "email": "reza@example.com",
+            "email_verified_at": "2026-11-28T09:03:34.000000Z",
+            "role": "student",
+            "created_at": "2026-11-28T09:02:38.000000Z",
+            "updated_at": "2026-11-28T15:56:10.000000Z"
+          },
+          {
+            "id": 4,
+            "name": "Sara",
+            "email": "sara@example.com",
+            "email_verified_at": "2026-11-29T16:06:27.000000Z",
+            "role": "admin",
+            "created_at": "2026-11-29T16:00:47.000000Z",
+            "updated_at": "2026-11-29T16:06:27.000000Z"
+          },
+          {
+            "id": 5,
+            "name": "Zahra",
+            "email": "zahra@example.com",
+            "email_verified_at": "2026-11-30T09:13:06.000000Z",
+            "role": "teacher",
+            "created_at": "2026-11-30T09:12:07.000000Z",
+            "updated_at": "2026-11-30T09:13:06.000000Z"
+          },
+          {
+            "id": 6,
+            "name": "Ahmad",
+            "email": "ahmad@example.com",
+            "email_verified_at": "2026-12-11T13:34:02.000000Z",
+            "role": "teacher",
+            "created_at": "2026-12-11T13:31:49.000000Z",
+            "updated_at": "2026-12-11T13:40:44.000000Z"
+          },
+          {
+            "id": 7,
+            "name": "Mona",
+            "email": "mona@example.com",
+            "email_verified_at": "2026-12-11T15:01:49.000000Z",
+            "role": "student",
+            "created_at": "2026-12-11T14:57:28.000000Z",
+            "updated_at": "2026-12-11T15:01:49.000000Z"
+          },
+          {
+            "id": 8,
+            "name": "Marzi",
+            "email": "marzi@example.com",
+            "email_verified_at": "2026-12-16T17:21:00.000000Z",
+            "role": "teacher",
+            "created_at": "2026-12-16T17:15:05.000000Z",
+            "updated_at": "2026-12-16T17:38:00.000000Z"
+          }
+        ],
+        "courses": [
+          {
+            "id": 2,
+            "teacher_id": 2,
+            "title": "PHP Course",
+            "description": "PHP Course",
+            "price": "150.00",
+            "cover_image": "images/1795968735_دنبال-بهترین-لپ-تاب-های-گیمینگ-2022-گلدن-آفر.jpg",
+            "created_at": "2026-11-29T16:12:17.000000Z",
+            "updated_at": "2026-11-29T16:12:17.000000Z"
+          },
+          {
+            "id": 3,
+            "teacher_id": 2,
+            "title": "آموزش مقدماتی پایتون",
+            "description": "در این دوره با مفاهیم پایه برنامه نویسی پایتون، متغیرها، شرط ها، حلقه ها و توابع آشنا می شوید.",
+            "price": "0.00",
+            "cover_image": "images/1796542685_xbox-acquisition-upsell.jpg",
+            "created_at": "2026-12-06T07:38:06.000000Z",
+            "updated_at": "2026-12-06T07:38:06.000000Z"
+          },
+          {
+            "id": 4,
+            "teacher_id": 6,
+            "title": "لاراول",
+            "description": "دوره مقدماتی لاراول",
+            "price": "20000.00",
+            "cover_image": "images/1796997066_windows-11-minimal-windows-logo-5k-8k-7680x4320-7381.png",
+            "created_at": "2026-12-11T13:51:08.000000Z",
+            "updated_at": "2026-12-11T13:51:08.000000Z"
+          },
+          {
+            "id": 5,
+            "teacher_id": 8,
+            "title": "هوش مصنوعی",
+            "description": "دوره هوش منصوعی",
+            "price": "0.00",
+            "cover_image": "images/1797444089_winter-mountain-3840x2160-24311.jpg",
+            "created_at": "2026-12-16T18:01:30.000000Z",
+            "updated_at": "2026-12-16T18:30:31.000000Z"
+          }
+        ]
+      }
+order: 1000

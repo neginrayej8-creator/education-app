@@ -7,11 +7,12 @@ use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Laravel\Sanctum\HasApiTokens;
 
 class User extends Authenticatable
 {
     /** @use HasFactory<UserFactory> */
-    use HasFactory, Notifiable;
+    use HasApiTokens, HasFactory, Notifiable;
 
     /**
      * The attributes that are mass assignable.
@@ -47,13 +48,13 @@ class User extends Authenticatable
         ];
     }
 
-    public function courses() 
+    public function courses()
     {
         return $this->hasMany(Course::class, 'teacher_id');
     }
 
     public function enrollments()
     {
-        return $this->hasMany(Enrollment::class,'student_id');
+        return $this->hasMany(Enrollment::class, 'student_id');
     }
 }

@@ -1,0 +1,102 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/student/dashboard
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.12
+    Cache-Control: no-cache, private
+    Date: Fri, 18 Dec 2026 12:18:59 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "user": {
+          "name": "Mona",
+          "email": "mona@example.com"
+        },
+        "courses": [
+          {
+            "id": 4,
+            "student_id": 7,
+            "course_id": 2,
+            "granted_by": 4,
+            "created_at": "2026-12-11T15:09:33.000000Z",
+            "updated_at": "2026-12-11T15:09:33.000000Z",
+            "course": {
+              "id": 2,
+              "teacher_id": 2,
+              "title": "PHP Course",
+              "description": "PHP Course",
+              "price": "150.00",
+              "cover_image": "images/1795968735_دنبال-بهترین-لپ-تاب-های-گیمینگ-2022-گلدن-آفر.jpg",
+              "created_at": "2026-11-29T16:12:17.000000Z",
+              "updated_at": "2026-11-29T16:12:17.000000Z"
+            }
+          },
+          {
+            "id": 5,
+            "student_id": 7,
+            "course_id": 5,
+            "granted_by": null,
+            "created_at": "2026-12-18T11:58:56.000000Z",
+            "updated_at": "2026-12-18T11:58:56.000000Z",
+            "course": {
+              "id": 5,
+              "teacher_id": 8,
+              "title": "هوش مصنوعی",
+              "description": "دوره هوش منصوعی",
+              "price": "0.00",
+              "cover_image": "images/1797444089_winter-mountain-3840x2160-24311.jpg",
+              "created_at": "2026-12-16T18:01:30.000000Z",
+              "updated_at": "2026-12-16T18:30:31.000000Z"
+            }
+          },
+          {
+            "id": 6,
+            "student_id": 7,
+            "course_id": 3,
+            "granted_by": null,
+            "created_at": "2026-12-18T12:01:01.000000Z",
+            "updated_at": "2026-12-18T12:01:01.000000Z",
+            "course": {
+              "id": 3,
+              "teacher_id": 2,
+              "title": "آموزش مقدماتی پایتون",
+              "description": "در این دوره با مفاهیم پایه برنامه نویسی پایتون، متغیرها، شرط ها، حلقه ها و توابع آشنا می شوید.",
+              "price": "0.00",
+              "cover_image": "images/1796542685_xbox-acquisition-upsell.jpg",
+              "created_at": "2026-12-06T07:38:06.000000Z",
+              "updated_at": "2026-12-06T07:38:06.000000Z"
+            }
+          },
+          {
+            "id": 7,
+            "student_id": 7,
+            "course_id": 4,
+            "granted_by": 6,
+            "created_at": "2026-12-18T12:08:48.000000Z",
+            "updated_at": "2026-12-18T12:08:48.000000Z",
+            "course": {
+              "id": 4,
+              "teacher_id": 6,
+              "title": "لاراول",
+              "description": "دوره مقدماتی لاراول",
+              "price": "20000.00",
+              "cover_image": "images/1796997066_windows-11-minimal-windows-logo-5k-8k-7680x4320-7381.png",
+              "created_at": "2026-12-11T13:51:08.000000Z",
+              "updated_at": "2026-12-11T13:51:08.000000Z"
+            }
+          }
+        ],
+        "courses_count": 4
+      }
+order: 1000

@@ -1,0 +1,53 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/courses
+  method: POST
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: هوش مصنوعی
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: دوره مقدماتی هوش مصنوعی
+        description: ""
+        disabled: false
+      - type: text
+        key: price
+        value: "0"
+        description: ""
+        disabled: false
+      - type: file
+        key: cover_image
+        src:
+          - postman-cloud:///1f1f97a1-615f-44a0-9b3e-e11282973f92
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.12
+    Cache-Control: no-cache, private
+    Date: Wed, 16 Dec 2026 18:01:30 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "title": "هوش مصنوعی",
+        "description": "دوره مقدماتی هوش مصنوعی",
+        "price": "0",
+        "cover_image": "images/1797444089_winter-mountain-3840x2160-24311.jpg",
+        "teacher_id": 8,
+        "updated_at": "2026-12-16T18:01:30.000000Z",
+        "created_at": "2026-12-16T18:01:30.000000Z",
+        "id": 5
+      }
+order: 1000

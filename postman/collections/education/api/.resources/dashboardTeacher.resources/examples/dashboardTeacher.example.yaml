@@ -1,0 +1,78 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/teacher/dashboard
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.12
+    Cache-Control: no-cache, private
+    Date: Fri, 18 Dec 2026 12:22:09 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "user": {
+          "name": "Marzi",
+          "email": "marzi@example.com"
+        },
+        "courses": [
+          {
+            "id": 5,
+            "teacher_id": 8,
+            "title": "هوش مصنوعی",
+            "description": "دوره هوش منصوعی",
+            "price": "0.00",
+            "cover_image": "images/1797444089_winter-mountain-3840x2160-24311.jpg",
+            "created_at": "2026-12-16T18:01:30.000000Z",
+            "updated_at": "2026-12-16T18:30:31.000000Z",
+            "sections": [
+              {
+                "id": 7,
+                "course_id": 5,
+                "title": "فصل اول",
+                "description": "توضیحات جدید",
+                "order": 1,
+                "created_at": "2026-12-16T18:37:12.000000Z",
+                "updated_at": "2026-12-18T08:59:32.000000Z",
+                "lessons": [
+                  {
+                    "id": 6,
+                    "section_id": 7,
+                    "title": "جلسه اول هوش مصنوعی",
+                    "description": "ابزار کار با هوش صنوعی",
+                    "video": null,
+                    "file": "files/1SpJ174b2ZzPmLxsldAz8eQTcUr7XypKjs6aE5Rc.pdf",
+                    "order": 1,
+                    "created_at": "2026-12-16T19:25:48.000000Z",
+                    "updated_at": "2026-12-18T09:13:56.000000Z"
+                  }
+                ]
+              }
+            ],
+            "enrollments": [
+              {
+                "id": 5,
+                "student_id": 7,
+                "course_id": 5,
+                "granted_by": null,
+                "created_at": "2026-12-18T11:58:56.000000Z",
+                "updated_at": "2026-12-18T11:58:56.000000Z",
+                "student": {
+                  "id": 7,
+                  "name": "Mona"
+                }
+              }
+            ]
+          }
+        ],
+        "courses_count": 1
+      }
+order: 1000

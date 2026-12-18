@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/courses/4/sections
+method: GET
+headers:
+  Accept: application/json
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_097j}}"
+examples: .resources/indexSection.resources/examples
+order: 12000

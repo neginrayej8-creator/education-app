@@ -1,0 +1,20 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/sections/7
+method: PUT
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"description\": \"توضیحات جدید\",\r
+
+    \    \"order\": 1\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_097j}}"
+examples: .resources/updateSection.resources/examples
+order: 10000
