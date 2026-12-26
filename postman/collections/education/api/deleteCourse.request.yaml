@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/courses/2
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_0shm}}"
+examples: .resources/deleteCourse.resources/examples
+order: 23000

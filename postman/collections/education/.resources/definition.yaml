@@ -15,3 +15,9 @@ variables:
   - key: auth_secret_02jx
     secret: true
     disabled: false
+  - key: auth_secret_0shm
+    secret: true
+    disabled: false
+  - key: auth_secret_05p0
+    secret: true
+    disabled: false

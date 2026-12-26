@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/courses
+method: GET
+examples: .resources/indexCourse.resources/examples
+order: 22000

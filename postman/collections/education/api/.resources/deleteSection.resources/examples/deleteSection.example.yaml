@@ -1,0 +1,22 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/sections/6
+  method: DELETE
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.12
+    Cache-Control: no-cache, private
+    Date: Mon, 21 Dec 2026 09:59:12 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Section and its lessons deleted successfully"
+      }
+order: 1000

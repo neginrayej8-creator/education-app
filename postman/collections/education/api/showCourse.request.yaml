@@ -1,5 +1,5 @@
 $kind: http-request
-url: ""
+url: http://127.0.0.1:8000/api/courses/5
 method: GET
 examples: .resources/showCourse.resources/examples
 order: 14000

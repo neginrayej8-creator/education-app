@@ -4,14 +4,19 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Course;
+use App\Models\Lesson;
 use App\Models\User;
+use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 
 class CourseController extends Controller
 {
     public function index()
     {
-        $courses = Course::all();
+        $courses = Cache::remember('courses', 300, function () {
+            return Course::all();
+        });
 
         return response()->json($courses);
     }
@@ -65,6 +70,8 @@ class CourseController extends Controller
             'cover_image' => $filename
         ]);
 
+        Cache::forget('courses');
+
         return response()->json($course, 201);
     }
 
@@ -98,8 +105,12 @@ class CourseController extends Controller
             'cover_image' => $request->hasFile('cover_image')  ?  $coverPath :  $course->cover_image,
         ]);
 
+        Cache::forget('courses');
+
         return response()->json($course, 200);
     }
+
+
     public function destroy(Request $request, Course $course)
     {
         if ($request->user()->role != 'admin' && $course->teacher_id != $request->user()->id) {
@@ -108,35 +119,45 @@ class CourseController extends Controller
             ], 403);
         }
 
-        $sections = $course->sections;
+        $sections = $course->sections()->with('lessons')->get();
+
+        $files = [];
 
         foreach ($sections as $section) {
-
-            $lessons = $section->lessons;
-
-            foreach ($lessons as $lesson) {
+            foreach ($section->lessons as $lesson) {
 
                 if ($lesson->video) {
-                    Storage::delete($lesson->video);
+                    $files[] = $lesson->video;
                 }
 
                 if ($lesson->file) {
-                    Storage::delete($lesson->file);
+                    $files[] = $lesson->file;
                 }
-
-                $lesson->delete();
             }
-
-            $section->delete();
         }
-
-        $course->enrollments()->delete();
 
         if ($course->cover_image) {
-            Storage::delete($course->cover_image);
+            $files[] = $course->cover_image;
         }
 
-        $course->delete();
+        DB::transaction(function () use ($sections, $course) {
+
+            $sectionIds = $sections->pluck('id');
+
+            Lesson::whereIn('section_id', $sectionIds)->delete();
+
+            $course->sections()->delete();
+
+            $course->enrollments()->delete();
+
+            $course->delete();
+        });
+
+        foreach ($files as $file) {
+            Storage::delete($file);
+        }
+
+        Cache::forget('courses');
 
         return response()->json([
             'message' => 'Course deleted successfully'

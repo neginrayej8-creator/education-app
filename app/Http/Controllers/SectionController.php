@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Course;
 use App\Models\Section;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 
 class SectionController extends Controller
@@ -92,18 +93,28 @@ class SectionController extends Controller
 
         $lessons = $section->lessons;
 
+        $files = [];
+
         foreach ($lessons as $lesson) {
             if ($lesson->video) {
-                Storage::delete($lesson->video);
+                $files[] = $lesson->video;
             }
 
             if ($lesson->file) {
-                Storage::delete($lesson->file);
+                $files[] = $lesson->file;
             }
-            $lesson->delete();
         }
 
-        $section->delete();
+        DB::transaction(function () use ($section) {
+
+            $section->lessons()->delete();
+
+            $section->delete();
+        });
+
+        foreach ($files as $file) {
+            Storage::delete($file);
+        }
 
         return response()->json([
             'message' => 'Section and its lessons deleted successfully'

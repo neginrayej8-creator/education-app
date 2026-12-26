@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/sections/6
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_05p0}}"
+examples: .resources/deleteSection.resources/examples
+order: 24000
